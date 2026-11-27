@@ -1,0 +1,15 @@
+/* Optional MonoYou Warm companion. Load only in profiles using this theme.
+   Read the surface and focus colors from the installed theme. */
+:root[lwtheme] #tabbrowser-tabs .tab-background[selected] {
+  box-shadow: none !important;
+}
+
+@media -moz-pref("browser.nova.enabled") {
+  :root[lwtheme] #navigator-toolbox:not([theme-image-in-toolbox], .fullscreen-floating-toolbox) {
+    background-color: var(--toolbar-background-color) !important;
+  }
+
+  :root[lwtheme] :is(#urlbar, #searchbar-new)[breakout-extend][focused]:not([suppress-focus-border]) > .urlbar-input-container {
+    outline-color: var(--toolbar-field-border-color-focus) !important;
+  }
+}

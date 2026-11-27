@@ -1,0 +1,33 @@
+# MonoYou Cold Semantic
+
+[colors.primary]
+background = "#151619"
+foreground = "#C0C4CC"
+
+[colors.cursor]
+text = "#111214"
+cursor = "#C0C4CC"
+
+[colors.selection]
+text = "#C0C4CC"
+background = "#454A53"
+
+[colors.normal]
+black = "#292C32"
+red = "#A48C89"
+green = "#869889"
+yellow = "#98927E"
+blue = "#8693A5"
+magenta = "#968EA1"
+cyan = "#7E989C"
+white = "#9298A3"
+
+[colors.bright]
+black = "#454A53"
+red = "#D9BFBC"
+green = "#B9CCBC"
+yellow = "#CCC6B1"
+blue = "#BAC8DA"
+magenta = "#CBC2D6"
+cyan = "#B1CCD1"
+white = "#C0C4CC"

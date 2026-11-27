@@ -1,0 +1,7 @@
+@OBSThemeMeta {
+    name: 'Cold';
+    id: 'com.monoyou.Cold';
+    extends: 'com.monoyou.Theme';
+    author: 'MonoYou';
+    dark: 'true';
+}

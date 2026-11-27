@@ -1,0 +1,88 @@
+# MonoYou Neutral Semantic for btop
+
+# Colors should be in 6 or 2 character hexadecimal or single spaced rgb decimal: "#RRGGBB", "#BW" or "0-255 0-255 0-255"
+# example for white: "#FFFFFF", "#ff" or "255 255 255".
+
+# All graphs and meters can be gradients
+# For single color graphs leave "mid" and "end" variable empty.
+# Use "start" and "end" variables for two color gradient
+# Use "start", "mid" and "end" for three color gradient
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#161616"
+
+# Main text color
+theme[main_fg]="#C6C6C6"
+
+# Title color for boxes
+theme[title]="#C6C6C6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#929292"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#4A4A4A"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#C6C6C6"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#4A4A4A"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#929292"
+
+# Cpu box outline color
+theme[cpu_box]="#4A4A4A"
+
+# Memory/disks box outline color
+theme[mem_box]="#4A4A4A"
+
+# Net up/down box outline color
+theme[net_box]="#4A4A4A"
+
+# Processes box outline color
+theme[proc_box]="#4A4A4A"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2C2C2C"
+
+# Temperature graph colors
+theme[temp_start]="#869889"
+theme[temp_mid]="#98927E"
+theme[temp_end]="#D9BFBC"
+
+# CPU graph colors
+theme[cpu_start]="#3F4B5A"
+theme[cpu_mid]="#8693A5"
+theme[cpu_end]="#BAC8DA"
+
+# Mem/Disk free meter
+theme[free_start]="#3F4F42"
+theme[free_mid]="#869889"
+theme[free_end]="#B9CCBC"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4E4657"
+theme[cached_mid]="#968EA1"
+theme[cached_end]="#CBC2D6"
+
+# Mem/Disk available meter
+theme[available_start]="#374F53"
+theme[available_mid]="#7E989C"
+theme[available_end]="#B1CCD1"
+
+# Mem/Disk used meter
+theme[used_start]="#4F4A38"
+theme[used_mid]="#98927E"
+theme[used_end]="#CCC6B1"
+
+# Download graph colors
+theme[download_start]="#374F53"
+theme[download_mid]="#7E989C"
+theme[download_end]="#B1CCD1"
+
+# Upload graph colors
+theme[upload_start]="#4E4657"
+theme[upload_mid]="#968EA1"
+theme[upload_end]="#CBC2D6"

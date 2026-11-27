@@ -1,0 +1,33 @@
+# MonoYou Neutral Semantic
+
+[colors.primary]
+background = "#161616"
+foreground = "#C6C6C6"
+
+[colors.cursor]
+text = "#121212"
+cursor = "#C6C6C6"
+
+[colors.selection]
+text = "#C6C6C6"
+background = "#4A4A4A"
+
+[colors.normal]
+black = "#2C2C2C"
+red = "#A48C89"
+green = "#869889"
+yellow = "#98927E"
+blue = "#8693A5"
+magenta = "#968EA1"
+cyan = "#7E989C"
+white = "#929292"
+
+[colors.bright]
+black = "#4A4A4A"
+red = "#D9BFBC"
+green = "#B9CCBC"
+yellow = "#CCC6B1"
+blue = "#BAC8DA"
+magenta = "#CBC2D6"
+cyan = "#B1CCD1"
+white = "#C6C6C6"

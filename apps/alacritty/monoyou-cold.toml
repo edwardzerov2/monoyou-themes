@@ -1,0 +1,33 @@
+# MonoYou Cold
+
+[colors.primary]
+background = "#151619"
+foreground = "#C0C4CC"
+
+[colors.cursor]
+text = "#111214"
+cursor = "#C0C4CC"
+
+[colors.selection]
+text = "#C0C4CC"
+background = "#454A53"
+
+[colors.normal]
+black = "#292C32"
+red = "#535964"
+green = "#656B77"
+yellow = "#7A808C"
+blue = "#9298A3"
+magenta = "#A9AFB9"
+cyan = "#C0C4CC"
+white = "#9298A3"
+
+[colors.bright]
+black = "#454A53"
+red = "#656B77"
+green = "#7A808C"
+yellow = "#9298A3"
+blue = "#A9AFB9"
+magenta = "#C0C4CC"
+cyan = "#C0C4CC"
+white = "#C0C4CC"

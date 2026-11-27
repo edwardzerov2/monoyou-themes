@@ -1,0 +1,52 @@
+{
+  "manifest_version": 2,
+  "name": "MonoYou Cold",
+  "version": "1.0.3",
+  "description": "MonoYou Cold theme for the Firefox interface.",
+  "theme": {
+    "colors": {
+      "frame": "#151619",
+      "frame_inactive": "#151619",
+      "tab_background_text": "#9298A3",
+      "tab_selected": "#111214",
+      "tab_text": "#C0C4CC",
+      "tab_loading": "#9298A3",
+      "toolbar": "#151619",
+      "toolbar_text": "#C0C4CC",
+      "toolbar_top_separator": "#0D0E10",
+      "toolbar_bottom_separator": "#292C32",
+      "toolbar_field": "#111214",
+      "toolbar_field_text": "#C0C4CC",
+      "toolbar_field_border": "transparent",
+      "toolbar_field_focus": "#111214",
+      "toolbar_field_text_focus": "#C0C4CC",
+      "toolbar_field_border_focus": "#9298A3",
+      "toolbar_field_highlight": "#C0C4CC",
+      "toolbar_field_highlight_text": "#111214",
+      "icons": "#C0C4CC",
+      "icons_attention": "#C0C4CC",
+      "popup": "#111214",
+      "popup_text": "#C0C4CC",
+      "popup_border": "#292C32",
+      "popup_highlight": "#202226",
+      "popup_highlight_text": "#C0C4CC",
+      "sidebar": "#111214",
+      "sidebar_border": "#292C32",
+      "sidebar_text": "#C0C4CC",
+      "sidebar_highlight": "#202226",
+      "sidebar_highlight_text": "#C0C4CC",
+      "ntp_background": "#151619",
+      "ntp_card_background": "#191B1F",
+      "ntp_text": "#C0C4CC",
+      "tab_line": "transparent"
+    },
+    "properties": {
+      "color_scheme": "dark"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "monoyou-cold@edwardzerov2.github.io"
+    }
+  }
+}

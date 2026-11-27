@@ -1,0 +1,43 @@
+@OBSThemeMeta {
+    name: 'Warm';
+    id: 'com.monoyou.Warm';
+    extends: 'com.monoyou.Theme';
+    author: 'MonoYou';
+    dark: 'true';
+}
+
+@OBSThemeVars {
+    --bg_window: #161514;
+    --bg_base: #121211;
+    --bg_preview: #0E0E0D;
+    --grey1: #514E49;
+    --grey2: #514E49;
+    --grey3: #2C2B2A;
+    --grey4: #2C2B2A;
+    --grey5: #222120;
+    --grey6: #1B1A19;
+    --grey7: #161514;
+    --grey8: #0E0E0D;
+    --text: #C8C5C1;
+    --text_light: #C8C5C1;
+    --text_muted: #A29E99;
+    --text_inactive: #A29E99;
+    --white1: #C8C5C1;
+    --white2: #C8C5C1;
+    --white3: #C8C5C1;
+    --white4: #A29E99;
+    --white5: #A29E99;
+    --primary: #514E49;
+    --primary_light: #2C2B2A;
+    --primary_lighter: #A29E99;
+    --primary_dark: #222120;
+    --primary_darker: #1B1A19;
+    --button_bg: #222120;
+    --button_bg_hover: #2C2B2A;
+    --button_border_focus: #A29E99;
+    --input_bg: #121211;
+    --input_bg_hover: #1B1A19;
+    --input_bg_focus: #1B1A19;
+    --input_border_focus: #A29E99;
+    --blue3: #514E49;
+}

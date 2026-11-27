@@ -1,0 +1,33 @@
+# MonoYou Warm
+
+[colors.primary]
+background = "#161514"
+foreground = "#C8C5C1"
+
+[colors.cursor]
+text = "#121211"
+cursor = "#C8C5C1"
+
+[colors.selection]
+text = "#C8C5C1"
+background = "#514E49"
+
+[colors.normal]
+black = "#2C2B2A"
+red = "#5D5753"
+green = "#706A66"
+yellow = "#857F7B"
+blue = "#9C9692"
+magenta = "#B3ADA9"
+cyan = "#C9C3BF"
+white = "#A29E99"
+
+[colors.bright]
+black = "#514E49"
+red = "#706A66"
+green = "#857F7B"
+yellow = "#9C9692"
+blue = "#B3ADA9"
+magenta = "#C9C3BF"
+cyan = "#C9C3BF"
+white = "#C8C5C1"
