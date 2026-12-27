@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-work_in_progress-9298A3?labelColor=454A53)
 
-A collection of minimal monochromatic themes for applications and websites. The existing themes use the **Cold**, **Neutral** and **Warm** palettes; the migration to the new MonoYou color system is in progress.
+A collection of minimal monochromatic themes for applications and websites. The new color system has two modes, **Helius** (light) and **Luna** (dark), each with nine color families. Existing theme files from the previous version are preserved while the new palettes are being implemented.
 
 Part of the MonoYou ecosystem.
 
@@ -10,55 +10,59 @@ Part of the MonoYou ecosystem.
 
 Themes are grouped by category in `apps/`. See the searchable [ecosystem catalog](https://edwardzerov2.github.io/monoyou-colors/#apps) for all projects.
 
+The checklist tracks the new Helius and Luna themes. ✓ = ready; ☐ = pending migration or upload.
+
 ### Terminals
 
-| Application | Original | Semantic |
+| Application | ☉ Helius | ☽ Luna |
 |---|:---:|:---:|
-| [Alacritty](apps/terminals/alacritty/) | ✓ | ✓ |
-| [Foot](apps/terminals/foot/) | ✓ | ✓ |
-| [Ghostty](apps/terminals/ghostty/) | ✓ | ✓ |
-| [Kitty](apps/terminals/kitty/) | ✓ | ✓ |
-| [Konsole](apps/terminals/konsole/) | ✓ | ✓ |
+| [Alacritty](apps/terminals/alacritty/) | ☐ | ☐ |
+| [Foot](apps/terminals/foot/) | ☐ | ☐ |
+| [Ghostty](apps/terminals/ghostty/) | ☐ | ☐ |
+| [Kitty](apps/terminals/kitty/) | ☐ | ☐ |
+| [Konsole](apps/terminals/konsole/) | ☐ | ☐ |
 
 ### Browsers
 
-| Application | Original | Semantic |
+| Application | ☉ Helius | ☽ Luna |
 |---|:---:|:---:|
-| [Firefox](apps/browsers/firefox/) | ✓ | — |
+| [Firefox](apps/browsers/firefox/) | ☐ | ☐ |
 
 ### CLI
 
-| Application | Original | Semantic |
+| Application | ☉ Helius | ☽ Luna |
 |---|:---:|:---:|
-| [btop](apps/cli/btop/) | ✓ | ✓ |
+| [btop](apps/cli/btop/) | ☐ | ☐ |
 
 ### Multimedia
 
-| Application | Original | Semantic |
+| Application | ☉ Helius | ☽ Luna |
 |---|:---:|:---:|
-| [OBS Studio](apps/media/obs-studio/) | ✓ | — |
+| [OBS Studio](apps/media/obs-studio/) | ☐ | ☐ |
 
 ### Editors
 
-| Application | Original | Semantic |
+| Application | ☉ Helius | ☽ Luna |
 |---|:---:|:---:|
-| [Kate / KWrite](apps/editors/kate-kwrite/) | ✓ | — |
-| [Zed](apps/editors/zed/) | Pending upload | — |
+| [Kate / KWrite](apps/editors/kate-kwrite/) | ☐ | ☐ |
+| [Zed](apps/editors/zed/) | ☐ | ☐ |
 
 ### Game launchers
 
-| Application | Original | Semantic |
+| Application | ☉ Helius | ☽ Luna |
 |---|:---:|:---:|
-| [Heroic Games Launcher](apps/games/heroic/) | Pending upload | — |
+| [Heroic Games Launcher](apps/games/heroic/) | ☐ | ☐ |
 
 ### Websites
 
 Website themes will be listed as they are added.
 
-## Editions
+## Variants
 
-- **Original:** Monochromatic colors based on the selected tonal variant.
-- **Semantic:** Monochromatic interface with shared semantic colors.
+- **☉ Helius:** Light mode, inspired by the sun.
+- **☽ Luna:** Dark mode, inspired by the moon.
+
+Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou-colors).
 
 ## Installation
 
