@@ -18,7 +18,7 @@ The checklist tracks the new Helius and Luna themes. ✓ = ready; — = not avai
 |  | [Foot](apps/terminals/foot/) | — | — |
 |  | [Ghostty](apps/terminals/ghostty/) | — | — |
 |  | [Kitty](apps/terminals/kitty/) | — | — |
-|  | [Konsole](apps/terminals/konsole/) | — | — |
+|  | [Konsole](apps/terminals/konsole/) | ✓ | ✓ |
 | **Browsers** | [Firefox](apps/browsers/firefox/) | — | — |
 | **CLI** | [btop](apps/cli/btop/) | — | — |
 | **Multimedia** | [OBS Studio](apps/media/obs-studio/) | — | — |
