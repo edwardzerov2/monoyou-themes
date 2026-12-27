@@ -12,7 +12,7 @@ Themes are grouped by category in `apps/`. See the searchable [ecosystem catalog
 
 The checklist tracks the new Helius and Luna themes. ✓ = ready; — = not available yet.
 
-| Category | Application | ☉ Helius | ☽ Luna |
+| Category | Application | Helius | Luna |
 | :--- | :--- | :---: | :---: |
 | **Terminals** | [Alacritty](apps/terminals/alacritty/) | — | — |
 |  | [Foot](apps/terminals/foot/) | — | — |
@@ -30,8 +30,8 @@ Website themes will be listed as they are added.
 
 ## Variants
 
-- **☉ Helius:** Light mode, inspired by the sun.
-- **☽ Luna:** Dark mode, inspired by the moon.
+- **Helius:** Light mode, inspired by the sun.
+- **Luna:** Dark mode, inspired by the moon.
 
 Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou-colors).
 
