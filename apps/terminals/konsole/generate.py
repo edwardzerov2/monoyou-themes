@@ -10,7 +10,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 MODES = {"helius": "helius", "luna": "Luna"}
 FAMILIES = ("amber", "amethyst", "cobalt", "copper", "crimson", "lagoon", "pine", "rose", "slate")
-TEMPLATE = ROOT / "monoyou-neutral.colorscheme"
+
 
 
 def rgb(hex_color):
@@ -45,25 +45,25 @@ def roles(palette, mode):
     return {section: rgb(color) for section, color in result.items()}
 
 
-def render(template, palette, mode, family):
+def render(palette, mode, family):
     colors = roles(palette, mode)
-    seen = set()
-    section = None
-    output = []
-    for line in template.splitlines():
-        if line.startswith("[") and line.endswith("]"):
-            section = line[1:-1]
-        elif line.startswith("Color="):
-            if section in seen:
-                raise ValueError(f"Duplicate color section: {section}")
-            seen.add(section)
-            line = f"Color={colors[section]}"
-        elif section == "General" and line.startswith("Description="):
-            line = f"Description=MonoYou {mode.title()} {family.title()}"
-        output.append(line)
-    if seen != set(colors):
-        raise ValueError(f"Template is missing sections: {set(colors) - seen}")
-    return "\n".join(output) + "\n"
+    order = ["Background", "BackgroundFaint", "BackgroundIntense"]
+    for number in range(8):
+        order.extend(f"Color{number}{suffix}" for suffix in ("", "Faint", "Intense"))
+    order.extend(("Foreground", "ForegroundFaint", "ForegroundIntense"))
+    blocks = [f"[{section}]\nColor={colors[section]}" for section in order]
+    blocks.append(f"""[General]
+Anchor=0.5,0.5
+Blur=false
+ColorRandomization=false
+Description=MonoYou {mode.title()} {family.title()}
+FillStyle=Tile
+Opacity=1
+Wallpaper=
+WallpaperFlipType=NoFlip
+WallpaperOpacity=1""")
+    blocks.extend(f"[{section}]\nColor={colors[section]}" for section in ("SelectionBackground", "SelectionForeground"))
+    return "\n\n".join(blocks) + "\n"
 
 
 def main():
@@ -72,7 +72,6 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT)
     parser.add_argument("--check", action="store_true", help="Check existing schemes against the palettes.")
     args = parser.parse_args()
-    template = TEMPLATE.read_text()
     generated = {}
     for mode, folder in MODES.items():
         for family in FAMILIES:
@@ -80,7 +79,7 @@ def main():
             if palette["variant"] != family:
                 raise ValueError(f"Unexpected palette family: {palette['variant']}")
             name = f"monoyou-{mode}-{family}.colorscheme"
-            generated[name] = render(template, palette, mode, family)
+            generated[name] = render(palette, mode, family)
     if args.check:
         for name, content in generated.items():
             if (args.output / name).read_text() != content:

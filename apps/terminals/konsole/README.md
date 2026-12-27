@@ -11,11 +11,11 @@ mkdir -p "${XDG_DATA_HOME:-$HOME/.local/share}/konsole"
 cp monoyou-{helius,luna}-*.colorscheme "${XDG_DATA_HOME:-$HOME/.local/share}/konsole/"
 ```
 
-Choose a MonoYou scheme in the Konsole profile's Appearance settings. The previous Cold, Neutral and Warm schemes remain available separately.
+Choose a MonoYou scheme in the Konsole profile's Appearance settings.
 
 ## Color mapping
 
-The original Neutral (non-semantic) scheme is the template. All ANSI colors remain monochromatic.
+The mapping is based on the original Neutral (non-semantic) scheme. All ANSI colors remain monochromatic.
 
 - Background: `base`; foreground: `text`; faint foreground: `subtext`.
 - ANSI 0: `accent`, faint `overlay2`, intense `subtext`.
@@ -23,7 +23,7 @@ The original Neutral (non-semantic) scheme is the template. All ANSI colors rema
 - ANSI 7: `subtext`, faint `step2`, intense `text`.
 - Selection: `accent` with `text` in Luna or `island1` in Helius for readable contrast.
 
-Opacity, wallpaper and other General settings are inherited from the original theme.
+Opacity, wallpaper and other General settings retain the original theme settings.
 
 ## Regenerate
 
