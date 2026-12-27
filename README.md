@@ -10,50 +10,21 @@ Part of the MonoYou ecosystem.
 
 Themes are grouped by category in `apps/`. See the searchable [ecosystem catalog](https://edwardzerov2.github.io/monoyou-colors/#apps) for all projects.
 
-The checklist tracks the new Helius and Luna themes. ✓ = ready; ☐ = pending migration or upload.
+The checklist tracks the new Helius and Luna themes. ✓ = ready; — = not available yet.
 
-### Terminals
-
-| Application | ☉ Helius | ☽ Luna |
-|---|:---:|:---:|
-| [Alacritty](apps/terminals/alacritty/) | ☐ | ☐ |
-| [Foot](apps/terminals/foot/) | ☐ | ☐ |
-| [Ghostty](apps/terminals/ghostty/) | ☐ | ☐ |
-| [Kitty](apps/terminals/kitty/) | ☐ | ☐ |
-| [Konsole](apps/terminals/konsole/) | ☐ | ☐ |
-
-### Browsers
-
-| Application | ☉ Helius | ☽ Luna |
-|---|:---:|:---:|
-| [Firefox](apps/browsers/firefox/) | ☐ | ☐ |
-
-### CLI
-
-| Application | ☉ Helius | ☽ Luna |
-|---|:---:|:---:|
-| [btop](apps/cli/btop/) | ☐ | ☐ |
-
-### Multimedia
-
-| Application | ☉ Helius | ☽ Luna |
-|---|:---:|:---:|
-| [OBS Studio](apps/media/obs-studio/) | ☐ | ☐ |
-
-### Editors
-
-| Application | ☉ Helius | ☽ Luna |
-|---|:---:|:---:|
-| [Kate / KWrite](apps/editors/kate-kwrite/) | ☐ | ☐ |
-| [Zed](apps/editors/zed/) | ☐ | ☐ |
-
-### Game launchers
-
-| Application | ☉ Helius | ☽ Luna |
-|---|:---:|:---:|
-| [Heroic Games Launcher](apps/games/heroic/) | ☐ | ☐ |
-
-### Websites
+| Category | Application | ☉ Helius | ☽ Luna |
+| :--- | :--- | :---: | :---: |
+| **Terminals** | [Alacritty](apps/terminals/alacritty/) | — | — |
+|  | [Foot](apps/terminals/foot/) | — | — |
+|  | [Ghostty](apps/terminals/ghostty/) | — | — |
+|  | [Kitty](apps/terminals/kitty/) | — | — |
+|  | [Konsole](apps/terminals/konsole/) | — | — |
+| **Browsers** | [Firefox](apps/browsers/firefox/) | — | — |
+| **CLI** | [btop](apps/cli/btop/) | — | — |
+| **Multimedia** | [OBS Studio](apps/media/obs-studio/) | — | — |
+| **Editors** | [Kate / KWrite](apps/editors/kate-kwrite/) | — | — |
+|  | [Zed](apps/editors/zed/) | — | — |
+| **Game launchers** | [Heroic Games Launcher](apps/games/heroic/) | — | — |
 
 Website themes will be listed as they are added.
 
