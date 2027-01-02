@@ -27,8 +27,8 @@ The checklist tracks the new Helius and Luna monochromatic themes and semantic t
 | **Browsers** | [Firefox](apps/browsers/firefox/) | — | — | — |
 | **CLI** | [btop](apps/cli/btop/) | ✓ | ✓ | — |
 | **Multimedia** | [OBS Studio](apps/media/obs-studio/) | — | — | — |
-| **Editors** | [Kate / KWrite](apps/editors/kate-kwrite/) | — | — | — |
-|  | [Zed](apps/editors/zed/) | — | — | — |
+| **Editors** | [Kate / KWrite](apps/editors/kate-kwrite/) | ✓ | ✓ | ✓ |
+|  | [Zed](apps/editors/zed/) | ✓ | ✓ | ✓ |
 | **Game launchers** | [Heroic Games Launcher](apps/games/heroic/) | — | — | — |
 
 Website themes will be listed as they are added.
@@ -40,7 +40,7 @@ Website themes will be listed as they are added.
 
 Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou).
 
-Terminal themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna. All ten listed terminals support both variants for all 18 Helius and Luna palettes (360 current themes). Each uses its native theme format.
+Terminal and editor themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna. All ten listed terminals support both variants for all 18 Helius and Luna palettes (360 current themes). Kate/KWrite and Zed also support both variants (72 editor themes). Each uses its native theme format.
 
 ## Installation
 
