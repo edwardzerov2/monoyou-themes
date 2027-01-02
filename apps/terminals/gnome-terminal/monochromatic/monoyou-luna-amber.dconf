@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Amber'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#CDCCC4'
+background-color='#191814'
+cursor-background-color='#CDCCC4'
+cursor-foreground-color='#151410'
+highlight-background-color='#4B4A40'
+highlight-foreground-color='#CDCCC4'
+palette=['#4B4A40', '#5A5A4D', '#6C6C5E', '#818173', '#99998C', '#B0AFA4', '#C5C4BC', '#9C9C8F', '#9C9C8F', '#6C6C5E', '#818173', '#99998C', '#B0AFA4', '#C5C4BC', '#C5C4BC', '#CDCCC4']

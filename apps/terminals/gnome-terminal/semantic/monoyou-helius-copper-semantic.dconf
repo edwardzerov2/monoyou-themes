@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Copper Semantic'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#3E342B'
+background-color='#EBE6E1'
+cursor-background-color='#3E342B'
+cursor-foreground-color='#F1ECE8'
+highlight-background-color='#73614F'
+highlight-foreground-color='#F1ECE8'
+palette=['#73614F', '#6F5856', '#546354', '#61604C', '#565F70', '#625A6D', '#4C6461', '#6B5E52', '#6B5E52', '#6F5856', '#546354', '#61604C', '#565F70', '#625A6D', '#4C6461', '#3E342B']

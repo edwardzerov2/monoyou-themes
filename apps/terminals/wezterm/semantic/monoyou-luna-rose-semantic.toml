@@ -1,0 +1,13 @@
+[colors]
+foreground = "#D2C9CE"
+background = "#1B1719"
+cursor_bg = "#D2C9CE"
+cursor_fg = "#171315"
+cursor_border = "#D2C9CE"
+selection_bg = "#51464C"
+selection_fg = "#D2C9CE"
+ansi = ["#51464C", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#A4969D"]
+brights = ["#A4969D", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#D2C9CE"]
+
+[metadata]
+name = "MonoYou Luna Rose Semantic"

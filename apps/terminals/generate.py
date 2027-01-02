@@ -7,7 +7,11 @@ from pathlib import Path
 from konsole.generate import FAMILIES, MODES, hex_roles, load_palette, load_semantic, rgb
 
 ROOT = Path(__file__).resolve().parent
-TERMINALS = {"alacritty": ".toml", "foot": ".ini", "ghostty": "", "kitty": ".conf"}
+TERMINALS = {
+    "alacritty": ".toml", "foot": ".ini", "ghostty": "", "kitty": ".conf",
+    "gnome-terminal": ".dconf", "ptyxis": ".palette", "termux": ".properties",
+    "wezterm": ".toml", "xfce-terminal": ".theme",
+}
 ANSI = ("black", "red", "green", "yellow", "blue", "magenta", "cyan", "white")
 VARIANTS = ("monochromatic", "semantic")
 
@@ -87,7 +91,73 @@ def render_kitty(v, name, mode):
     return "\n".join(lines) + "\n"
 
 
-RENDERERS = {"alacritty": render_alacritty, "foot": render_foot, "ghostty": render_ghostty, "kitty": render_kitty}
+def render_ptyxis(v, name, mode):
+    # A single-face palette keeps explicit Helius/Luna choices independent
+    # of the system appearance; Ptyxis accepts this in [Palette].
+    lines = ["[Palette]", f"Name={name}", "UseSystemAccent=false",
+             f'Foreground={v["foreground"]}', f'Background={v["background"]}',
+             f'CursorBackground={v["cursor"]}', f'CursorForeground={v["cursor_text"]}',
+             f'TitlebarForeground={v["foreground"]}', f'TitlebarBackground={v["background"]}']
+    lines.extend(f"Color{i}={color}" for i, color in enumerate(v["normal"] + v["bright"]))
+    return "\n".join(lines) + "\n"
+
+
+def render_wezterm(v, name, mode):
+    lines = ["[colors]"]
+    for key, role in (
+        ("foreground", "foreground"), ("background", "background"),
+        ("cursor_bg", "cursor"), ("cursor_fg", "cursor_text"),
+        ("cursor_border", "cursor"), ("selection_bg", "selection_bg"),
+        ("selection_fg", "selection_fg"),
+    ):
+        lines.append(f'{key} = "{v[role]}"')
+    for key, role in (("ansi", "normal"), ("brights", "bright")):
+        lines.append(f'{key} = [' + ", ".join(f'"{c}"' for c in v[role]) + "]")
+    lines += ["", "[metadata]", f'name = "{name}"']
+    return "\n".join(lines) + "\n"
+
+
+def render_gnome_terminal(v, name, mode):
+    # Native dconf profile fragment. Register a new UUID separately.
+    lines = ["[/]", f"visible-name={name!r}", "use-theme-colors=false",
+             "cursor-colors-set=true", "highlight-colors-set=true"]
+    for key, role in (
+        ("foreground-color", "foreground"), ("background-color", "background"),
+        ("cursor-background-color", "cursor"), ("cursor-foreground-color", "cursor_text"),
+        ("highlight-background-color", "selection_bg"), ("highlight-foreground-color", "selection_fg"),
+    ):
+        lines.append(f"{key}={v[role]!r}")
+    lines.append(f'palette={list(v["normal"] + v["bright"])!r}')
+    return "\n".join(lines) + "\n"
+
+
+def render_xfce_terminal(v, name, mode):
+    lines = ["[Scheme]", f"Name={name}", "ColorUseTheme=FALSE",
+             "ColorCursorUseDefault=FALSE", "ColorSelectionUseDefault=FALSE",
+             "ColorBackgroundVary=FALSE"]
+    for key, role in (
+        ("ColorForeground", "foreground"), ("ColorBackground", "background"),
+        ("ColorCursor", "cursor"), ("ColorCursorForeground", "cursor_text"),
+        ("ColorSelection", "selection_fg"), ("ColorSelectionBackground", "selection_bg"),
+    ):
+        lines.append(f"{key}={v[role]}")
+    lines.append("ColorPalette=" + ";".join(v["normal"] + v["bright"]))
+    return "\n".join(lines) + "\n"
+
+
+def render_termux(v, name, mode):
+    lines = [f"# {name}", f'foreground={v["foreground"]}',
+             f'background={v["background"]}', f'cursor={v["cursor"]}']
+    lines.extend(f"color{i}={color}" for i, color in enumerate(v["normal"] + v["bright"]))
+    return "\n".join(lines) + "\n"
+
+
+RENDERERS = {
+    "alacritty": render_alacritty, "foot": render_foot, "ghostty": render_ghostty,
+    "kitty": render_kitty, "gnome-terminal": render_gnome_terminal,
+    "ptyxis": render_ptyxis, "termux": render_termux, "wezterm": render_wezterm,
+    "xfce-terminal": render_xfce_terminal,
+}
 
 
 def generate(palettes, terminals, variants):

@@ -1,0 +1,13 @@
+[Scheme]
+Name=MonoYou Helius Rose
+ColorUseTheme=FALSE
+ColorCursorUseDefault=FALSE
+ColorSelectionUseDefault=FALSE
+ColorBackgroundVary=FALSE
+ColorForeground=#3E3238
+ColorBackground=#ECE5E8
+ColorCursor=#3E3238
+ColorCursorForeground=#F1EBEE
+ColorSelection=#F1EBEE
+ColorSelectionBackground=#745D69
+ColorPalette=#745D69;#B7A8B0;#A5949D;#928089;#806C76;#6C5862;#57444E;#6C5B64;#6C5B64;#A5949D;#928089;#806C76;#6C5862;#57444E;#57444E;#3E3238

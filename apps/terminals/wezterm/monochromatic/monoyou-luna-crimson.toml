@@ -1,0 +1,13 @@
+[colors]
+foreground = "#D4C9C8"
+background = "#1C1716"
+cursor_bg = "#D4C9C8"
+cursor_fg = "#181312"
+cursor_border = "#D4C9C8"
+selection_bg = "#524745"
+selection_fg = "#D4C9C8"
+ansi = ["#524745", "#635553", "#766765", "#8B7C7A", "#A29492", "#B9ABAA", "#CCC1C0", "#A69795"]
+brights = ["#A69795", "#766765", "#8B7C7A", "#A29492", "#B9ABAA", "#CCC1C0", "#CCC1C0", "#D4C9C8"]
+
+[metadata]
+name = "MonoYou Luna Crimson"

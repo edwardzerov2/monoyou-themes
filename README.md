@@ -17,8 +17,13 @@ The checklist tracks the new Helius and Luna monochromatic themes and semantic t
 | **Terminals** | [Alacritty](apps/terminals/alacritty/) | ✓ | ✓ | ✓ |
 |  | [Foot](apps/terminals/foot/) | ✓ | ✓ | ✓ |
 |  | [Ghostty](apps/terminals/ghostty/) | ✓ | ✓ | ✓ |
+|  | [GNOME Terminal](apps/terminals/gnome-terminal/) | ✓ | ✓ | ✓ |
 |  | [Kitty](apps/terminals/kitty/) | ✓ | ✓ | ✓ |
 |  | [Konsole](apps/terminals/konsole/) | ✓ | ✓ | ✓ |
+|  | [Ptyxis](apps/terminals/ptyxis/) | ✓ | ✓ | ✓ |
+|  | [Termux](apps/terminals/termux/) | ✓ | ✓ | ✓ |
+|  | [WezTerm](apps/terminals/wezterm/) | ✓ | ✓ | ✓ |
+|  | [Xfce Terminal](apps/terminals/xfce-terminal/) | ✓ | ✓ | ✓ |
 | **Browsers** | [Firefox](apps/browsers/firefox/) | — | — | — |
 | **CLI** | [btop](apps/cli/btop/) | ✓ | ✓ | — |
 | **Multimedia** | [OBS Studio](apps/media/obs-studio/) | — | — | — |
@@ -33,9 +38,9 @@ Website themes will be listed as they are added.
 - **Helius:** Light mode, inspired by the sun.
 - **Luna:** Dark mode, inspired by the moon.
 
-Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou-colors).
+Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou).
 
-Terminal themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna. Alacritty, Foot, Ghostty, Kitty and Konsole support both variants for all 18 Helius and Luna palettes.
+Terminal themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna. All ten listed terminals support both variants for all 18 Helius and Luna palettes (360 current themes). Each uses its native theme format.
 
 ## Installation
 
@@ -45,7 +50,7 @@ The automated installers are being revised for the categorized paths and the new
 
 ## Related Projects
 
-- [MonoYou Colors](https://github.com/edwardzerov2/monoyou-colors)
+- [MonoYou Colors](https://github.com/edwardzerov2/monoyou)
 - [MonoYou Cursors](https://github.com/edwardzerov2/monoyou-cursors)
 - [MonoYou Folders](https://github.com/edwardzerov2/monoyou-folders)
 - [MonoYou Plasma](https://github.com/edwardzerov2/monoyou-plasma)

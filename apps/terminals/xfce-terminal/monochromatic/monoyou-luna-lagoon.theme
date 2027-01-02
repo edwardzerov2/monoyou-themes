@@ -1,0 +1,13 @@
+[Scheme]
+Name=MonoYou Luna Lagoon
+ColorUseTheme=FALSE
+ColorCursorUseDefault=FALSE
+ColorSelectionUseDefault=FALSE
+ColorBackgroundVary=FALSE
+ColorForeground=#C4CFCD
+ColorBackground=#141919
+ColorCursor=#C4CFCD
+ColorCursorForeground=#101515
+ColorSelection=#C4CFCD
+ColorSelectionBackground=#404D4B
+ColorPalette=#404D4B;#4D5D5A;#5E6F6C;#738481;#8C9B99;#A4B2B0;#BCC7C5;#8F9F9C;#8F9F9C;#5E6F6C;#738481;#8C9B99;#A4B2B0;#BCC7C5;#BCC7C5;#C4CFCD

@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Amber'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#37372A'
+background-color='#E8E7E1'
+cursor-background-color='#37372A'
+cursor-foreground-color='#EDEDE8'
+highlight-background-color='#67664F'
+highlight-foreground-color='#EDEDE8'
+palette=['#67664F', '#AEAE9F', '#9C9B8A', '#888775', '#757460', '#61604C', '#4D4C38', '#636251', '#636251', '#9C9B8A', '#888775', '#757460', '#61604C', '#4D4C38', '#4D4C38', '#37372A']

@@ -1,0 +1,13 @@
+[Scheme]
+Name=MonoYou Helius Pine
+ColorUseTheme=FALSE
+ColorCursorUseDefault=FALSE
+ColorSelectionUseDefault=FALSE
+ColorBackgroundVary=FALSE
+ColorForeground=#2F392F
+ColorBackground=#E4E9E3
+ColorCursor=#2F392F
+ColorCursorForeground=#EAEEEA
+ColorSelection=#EAEEEA
+ColorSelectionBackground=#586A58
+ColorPalette=#586A58;#A5B0A5;#919E91;#7C8A7C;#687768;#546354;#404F40;#586558;#586558;#919E91;#7C8A7C;#687768;#546354;#404F40;#404F40;#2F392F

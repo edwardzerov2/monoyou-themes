@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2A383E"
+background = "#E1E8EB"
+cursor_bg = "#2A383E"
+cursor_fg = "#E8EEF1"
+cursor_border = "#2A383E"
+selection_bg = "#4F6974"
+selection_fg = "#E8EEF1"
+ansi = ["#4F6974", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#51646C"]
+brights = ["#51646C", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#2A383E"]
+
+[metadata]
+name = "MonoYou Helius Slate Semantic"

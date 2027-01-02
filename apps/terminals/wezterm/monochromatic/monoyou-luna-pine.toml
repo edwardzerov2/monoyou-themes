@@ -1,0 +1,13 @@
+[colors]
+foreground = "#C7CEC7"
+background = "#161916"
+cursor_bg = "#C7CEC7"
+cursor_fg = "#121512"
+cursor_border = "#C7CEC7"
+selection_bg = "#444C44"
+selection_fg = "#C7CEC7"
+ansi = ["#444C44", "#525C52", "#646E64", "#798379", "#919B91", "#A9B1A9", "#BFC6BF", "#949E94"]
+brights = ["#949E94", "#646E64", "#798379", "#919B91", "#A9B1A9", "#BFC6BF", "#BFC6BF", "#C7CEC7"]
+
+[metadata]
+name = "MonoYou Luna Pine"

@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Copper'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#3E342B'
+background-color='#EBE6E1'
+cursor-background-color='#3E342B'
+cursor-foreground-color='#F1ECE8'
+highlight-background-color='#73614F'
+highlight-foreground-color='#F1ECE8'
+palette=['#73614F', '#B6AAA0', '#A4978B', '#918375', '#7F6F61', '#6B5B4D', '#574739', '#6B5E52', '#6B5E52', '#A4978B', '#918375', '#7F6F61', '#6B5B4D', '#574739', '#574739', '#3E342B']

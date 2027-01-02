@@ -1,0 +1,13 @@
+[colors]
+foreground = "#C4CED2"
+background = "#14191B"
+cursor_bg = "#C4CED2"
+cursor_fg = "#101517"
+cursor_border = "#C4CED2"
+selection_bg = "#414C51"
+selection_fg = "#C4CED2"
+ansi = ["#414C51", "#4E5B61", "#5F6E74", "#748389", "#8D9AA0", "#A5B1B6", "#BCC6CA", "#8F9EA4"]
+brights = ["#8F9EA4", "#5F6E74", "#748389", "#8D9AA0", "#A5B1B6", "#BCC6CA", "#BCC6CA", "#C4CED2"]
+
+[metadata]
+name = "MonoYou Luna Slate"

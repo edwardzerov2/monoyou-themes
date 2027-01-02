@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Pine'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#2F392F'
+background-color='#E4E9E3'
+cursor-background-color='#2F392F'
+cursor-foreground-color='#EAEEEA'
+highlight-background-color='#586A58'
+highlight-foreground-color='#EAEEEA'
+palette=['#586A58', '#A5B0A5', '#919E91', '#7C8A7C', '#687768', '#546354', '#404F40', '#586558', '#586558', '#919E91', '#7C8A7C', '#687768', '#546354', '#404F40', '#404F40', '#2F392F']

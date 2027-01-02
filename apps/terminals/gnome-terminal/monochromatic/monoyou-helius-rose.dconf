@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Rose'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#3E3238'
+background-color='#ECE5E8'
+cursor-background-color='#3E3238'
+cursor-foreground-color='#F1EBEE'
+highlight-background-color='#745D69'
+highlight-foreground-color='#F1EBEE'
+palette=['#745D69', '#B7A8B0', '#A5949D', '#928089', '#806C76', '#6C5862', '#57444E', '#6C5B64', '#6C5B64', '#A5949D', '#928089', '#806C76', '#6C5862', '#57444E', '#57444E', '#3E3238']

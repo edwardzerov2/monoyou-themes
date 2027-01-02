@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3E342B"
+background = "#EBE6E1"
+cursor_bg = "#3E342B"
+cursor_fg = "#F1ECE8"
+cursor_border = "#3E342B"
+selection_bg = "#73614F"
+selection_fg = "#F1ECE8"
+ansi = ["#73614F", "#B6AAA0", "#A4978B", "#918375", "#7F6F61", "#6B5B4D", "#574739", "#6B5E52"]
+brights = ["#6B5E52", "#A4978B", "#918375", "#7F6F61", "#6B5B4D", "#574739", "#574739", "#3E342B"]
+
+[metadata]
+name = "MonoYou Helius Copper"

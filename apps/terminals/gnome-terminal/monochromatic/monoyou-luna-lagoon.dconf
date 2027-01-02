@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Lagoon'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#C4CFCD'
+background-color='#141919'
+cursor-background-color='#C4CFCD'
+cursor-foreground-color='#101515'
+highlight-background-color='#404D4B'
+highlight-foreground-color='#C4CFCD'
+palette=['#404D4B', '#4D5D5A', '#5E6F6C', '#738481', '#8C9B99', '#A4B2B0', '#BCC7C5', '#8F9F9C', '#8F9F9C', '#5E6F6C', '#738481', '#8C9B99', '#A4B2B0', '#BCC7C5', '#BCC7C5', '#C4CFCD']

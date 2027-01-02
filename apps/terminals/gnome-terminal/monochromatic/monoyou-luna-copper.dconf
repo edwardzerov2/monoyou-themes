@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Copper'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#D2CBC4'
+background-color='#1B1814'
+cursor-background-color='#D2CBC4'
+cursor-foreground-color='#171410'
+highlight-background-color='#504841'
+highlight-foreground-color='#D2CBC4'
+palette=['#504841', '#61574E', '#73695F', '#887E74', '#A0968D', '#B6ADA4', '#CAC3BC', '#A3998F', '#A3998F', '#73695F', '#887E74', '#A0968D', '#B6ADA4', '#CAC3BC', '#CAC3BC', '#D2CBC4']

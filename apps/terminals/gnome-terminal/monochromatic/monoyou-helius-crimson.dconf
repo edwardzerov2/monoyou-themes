@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Crimson'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#403230'
+background-color='#EDE5E4'
+cursor-background-color='#403230'
+cursor-foreground-color='#F2EBEA'
+highlight-background-color='#775D5A'
+highlight-foreground-color='#F2EBEA'
+palette=['#775D5A', '#B9A8A6', '#A89492', '#95807E', '#836C6A', '#6F5856', '#5B4442', '#6F5B59', '#6F5B59', '#A89492', '#95807E', '#836C6A', '#6F5856', '#5B4442', '#5B4442', '#403230']

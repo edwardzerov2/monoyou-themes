@@ -1,0 +1,13 @@
+[colors]
+foreground = "#37372A"
+background = "#E8E7E1"
+cursor_bg = "#37372A"
+cursor_fg = "#EDEDE8"
+cursor_border = "#37372A"
+selection_bg = "#67664F"
+selection_fg = "#EDEDE8"
+ansi = ["#67664F", "#AEAE9F", "#9C9B8A", "#888775", "#757460", "#61604C", "#4D4C38", "#636251"]
+brights = ["#636251", "#9C9B8A", "#888775", "#757460", "#61604C", "#4D4C38", "#4D4C38", "#37372A"]
+
+[metadata]
+name = "MonoYou Helius Amber"

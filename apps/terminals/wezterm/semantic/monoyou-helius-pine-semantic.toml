@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2F392F"
+background = "#E4E9E3"
+cursor_bg = "#2F392F"
+cursor_fg = "#EAEEEA"
+cursor_border = "#2F392F"
+selection_bg = "#586A58"
+selection_fg = "#EAEEEA"
+ansi = ["#586A58", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#586558"]
+brights = ["#586558", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#2F392F"]
+
+[metadata]
+name = "MonoYou Helius Pine Semantic"

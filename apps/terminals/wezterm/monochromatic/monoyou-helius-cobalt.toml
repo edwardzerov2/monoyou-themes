@@ -1,0 +1,13 @@
+[colors]
+foreground = "#303641"
+background = "#E4E7ED"
+cursor_bg = "#303641"
+cursor_fg = "#EAEDF2"
+cursor_border = "#303641"
+selection_bg = "#5B6479"
+selection_fg = "#EAEDF2"
+ansi = ["#5B6479", "#A6ADBA", "#929AA9", "#7E8696", "#6A7384", "#565F70", "#424B5C", "#596170"]
+brights = ["#596170", "#929AA9", "#7E8696", "#6A7384", "#565F70", "#424B5C", "#424B5C", "#303641"]
+
+[metadata]
+name = "MonoYou Helius Cobalt"

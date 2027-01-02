@@ -1,0 +1,13 @@
+[colors]
+foreground = "#C8CCD4"
+background = "#16181C"
+cursor_bg = "#C8CCD4"
+cursor_fg = "#121418"
+cursor_border = "#C8CCD4"
+selection_bg = "#454A53"
+selection_fg = "#C8CCD4"
+ansi = ["#454A53", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#959BA7"]
+brights = ["#959BA7", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#C8CCD4"]
+
+[metadata]
+name = "MonoYou Luna Cobalt Semantic"

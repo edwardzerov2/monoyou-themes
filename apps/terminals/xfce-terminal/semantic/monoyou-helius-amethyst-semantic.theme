@@ -1,0 +1,13 @@
+[Scheme]
+Name=MonoYou Helius Amethyst Semantic
+ColorUseTheme=FALSE
+ColorCursorUseDefault=FALSE
+ColorSelectionUseDefault=FALSE
+ColorBackgroundVary=FALSE
+ColorForeground=#38333F
+ColorBackground=#E8E6EC
+ColorCursor=#38333F
+ColorCursorForeground=#EEECF1
+ColorSelection=#EEECF1
+ColorSelectionBackground=#696075
+ColorPalette=#696075;#6F5856;#546354;#61604C;#565F70;#625A6D;#4C6461;#645D6D;#645D6D;#6F5856;#546354;#61604C;#565F70;#625A6D;#4C6461;#38333F

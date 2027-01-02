@@ -1,0 +1,13 @@
+[Scheme]
+Name=MonoYou Helius Amber
+ColorUseTheme=FALSE
+ColorCursorUseDefault=FALSE
+ColorSelectionUseDefault=FALSE
+ColorBackgroundVary=FALSE
+ColorForeground=#37372A
+ColorBackground=#E8E7E1
+ColorCursor=#37372A
+ColorCursorForeground=#EDEDE8
+ColorSelection=#EDEDE8
+ColorSelectionBackground=#67664F
+ColorPalette=#67664F;#AEAE9F;#9C9B8A;#888775;#757460;#61604C;#4D4C38;#636251;#636251;#9C9B8A;#888775;#757460;#61604C;#4D4C38;#4D4C38;#37372A

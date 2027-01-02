@@ -1,0 +1,13 @@
+[colors]
+foreground = "#CECAD2"
+background = "#19171B"
+cursor_bg = "#CECAD2"
+cursor_fg = "#151317"
+cursor_border = "#CECAD2"
+selection_bg = "#4C4851"
+selection_fg = "#CECAD2"
+ansi = ["#4C4851", "#5B5662", "#6D6875", "#827D8A", "#9A95A1", "#B1ACB7", "#C6C2CA", "#9D98A5"]
+brights = ["#9D98A5", "#6D6875", "#827D8A", "#9A95A1", "#B1ACB7", "#C6C2CA", "#C6C2CA", "#CECAD2"]
+
+[metadata]
+name = "MonoYou Luna Amethyst"

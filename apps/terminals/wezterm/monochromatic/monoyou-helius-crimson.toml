@@ -1,0 +1,13 @@
+[colors]
+foreground = "#403230"
+background = "#EDE5E4"
+cursor_bg = "#403230"
+cursor_fg = "#F2EBEA"
+cursor_border = "#403230"
+selection_bg = "#775D5A"
+selection_fg = "#F2EBEA"
+ansi = ["#775D5A", "#B9A8A6", "#A89492", "#95807E", "#836C6A", "#6F5856", "#5B4442", "#6F5B59"]
+brights = ["#6F5B59", "#A89492", "#95807E", "#836C6A", "#6F5856", "#5B4442", "#5B4442", "#403230"]
+
+[metadata]
+name = "MonoYou Helius Crimson"

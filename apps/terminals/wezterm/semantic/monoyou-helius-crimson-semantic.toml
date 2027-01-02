@@ -1,0 +1,13 @@
+[colors]
+foreground = "#403230"
+background = "#EDE5E4"
+cursor_bg = "#403230"
+cursor_fg = "#F2EBEA"
+cursor_border = "#403230"
+selection_bg = "#775D5A"
+selection_fg = "#F2EBEA"
+ansi = ["#775D5A", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#6F5B59"]
+brights = ["#6F5B59", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#403230"]
+
+[metadata]
+name = "MonoYou Helius Crimson Semantic"

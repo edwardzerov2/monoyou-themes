@@ -1,0 +1,13 @@
+[colors]
+foreground = "#38333F"
+background = "#E8E6EC"
+cursor_bg = "#38333F"
+cursor_fg = "#EEECF1"
+cursor_border = "#38333F"
+selection_bg = "#696075"
+selection_fg = "#EEECF1"
+ansi = ["#696075", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#645D6D"]
+brights = ["#645D6D", "#6F5856", "#546354", "#61604C", "#565F70", "#625A6D", "#4C6461", "#38333F"]
+
+[metadata]
+name = "MonoYou Helius Amethyst Semantic"

@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Amethyst'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#CECAD2'
+background-color='#19171B'
+cursor-background-color='#CECAD2'
+cursor-foreground-color='#151317'
+highlight-background-color='#4C4851'
+highlight-foreground-color='#CECAD2'
+palette=['#4C4851', '#5B5662', '#6D6875', '#827D8A', '#9A95A1', '#B1ACB7', '#C6C2CA', '#9D98A5', '#9D98A5', '#6D6875', '#827D8A', '#9A95A1', '#B1ACB7', '#C6C2CA', '#C6C2CA', '#CECAD2']

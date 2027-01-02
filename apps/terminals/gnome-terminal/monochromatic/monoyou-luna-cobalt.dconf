@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Cobalt'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#C8CCD4'
+background-color='#16181C'
+cursor-background-color='#C8CCD4'
+cursor-foreground-color='#121418'
+highlight-background-color='#454A53'
+highlight-foreground-color='#C8CCD4'
+palette=['#454A53', '#535964', '#656B77', '#7A808C', '#9298A3', '#AAAFB9', '#C0C4CC', '#959BA7', '#959BA7', '#656B77', '#7A808C', '#9298A3', '#AAAFB9', '#C0C4CC', '#C0C4CC', '#C8CCD4']

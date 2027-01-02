@@ -1,0 +1,13 @@
+[colors]
+foreground = "#CECAD2"
+background = "#19171B"
+cursor_bg = "#CECAD2"
+cursor_fg = "#151317"
+cursor_border = "#CECAD2"
+selection_bg = "#4C4851"
+selection_fg = "#CECAD2"
+ansi = ["#4C4851", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#9D98A5"]
+brights = ["#9D98A5", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#CECAD2"]
+
+[metadata]
+name = "MonoYou Luna Amethyst Semantic"

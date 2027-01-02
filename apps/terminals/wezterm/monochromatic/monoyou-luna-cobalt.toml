@@ -1,0 +1,13 @@
+[colors]
+foreground = "#C8CCD4"
+background = "#16181C"
+cursor_bg = "#C8CCD4"
+cursor_fg = "#121418"
+cursor_border = "#C8CCD4"
+selection_bg = "#454A53"
+selection_fg = "#C8CCD4"
+ansi = ["#454A53", "#535964", "#656B77", "#7A808C", "#9298A3", "#AAAFB9", "#C0C4CC", "#959BA7"]
+brights = ["#959BA7", "#656B77", "#7A808C", "#9298A3", "#AAAFB9", "#C0C4CC", "#C0C4CC", "#C8CCD4"]
+
+[metadata]
+name = "MonoYou Luna Cobalt"

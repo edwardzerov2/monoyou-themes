@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Cobalt'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#303641'
+background-color='#E4E7ED'
+cursor-background-color='#303641'
+cursor-foreground-color='#EAEDF2'
+highlight-background-color='#5B6479'
+highlight-foreground-color='#EAEDF2'
+palette=['#5B6479', '#A6ADBA', '#929AA9', '#7E8696', '#6A7384', '#565F70', '#424B5C', '#596170', '#596170', '#929AA9', '#7E8696', '#6A7384', '#565F70', '#424B5C', '#424B5C', '#303641']

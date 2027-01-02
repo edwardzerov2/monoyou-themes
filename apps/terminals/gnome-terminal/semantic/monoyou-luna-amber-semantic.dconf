@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Amber Semantic'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#CDCCC4'
+background-color='#191814'
+cursor-background-color='#CDCCC4'
+cursor-foreground-color='#151410'
+highlight-background-color='#4B4A40'
+highlight-foreground-color='#CDCCC4'
+palette=['#4B4A40', '#A29492', '#919B91', '#99998C', '#9298A3', '#9A95A1', '#8C9B99', '#9C9C8F', '#9C9C8F', '#A29492', '#919B91', '#99998C', '#9298A3', '#9A95A1', '#8C9B99', '#CDCCC4']

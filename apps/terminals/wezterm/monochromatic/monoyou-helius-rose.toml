@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3E3238"
+background = "#ECE5E8"
+cursor_bg = "#3E3238"
+cursor_fg = "#F1EBEE"
+cursor_border = "#3E3238"
+selection_bg = "#745D69"
+selection_fg = "#F1EBEE"
+ansi = ["#745D69", "#B7A8B0", "#A5949D", "#928089", "#806C76", "#6C5862", "#57444E", "#6C5B64"]
+brights = ["#6C5B64", "#A5949D", "#928089", "#806C76", "#6C5862", "#57444E", "#57444E", "#3E3238"]
+
+[metadata]
+name = "MonoYou Helius Rose"

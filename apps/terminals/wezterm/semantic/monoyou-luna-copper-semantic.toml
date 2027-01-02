@@ -1,0 +1,13 @@
+[colors]
+foreground = "#D2CBC4"
+background = "#1B1814"
+cursor_bg = "#D2CBC4"
+cursor_fg = "#171410"
+cursor_border = "#D2CBC4"
+selection_bg = "#504841"
+selection_fg = "#D2CBC4"
+ansi = ["#504841", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#A3998F"]
+brights = ["#A3998F", "#A29492", "#919B91", "#99998C", "#9298A3", "#9A95A1", "#8C9B99", "#D2CBC4"]
+
+[metadata]
+name = "MonoYou Luna Copper Semantic"

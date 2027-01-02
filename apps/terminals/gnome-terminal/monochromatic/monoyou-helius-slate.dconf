@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Helius Slate'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#2A383E'
+background-color='#E1E8EB'
+cursor-background-color='#2A383E'
+cursor-foreground-color='#E8EEF1'
+highlight-background-color='#4F6974'
+highlight-foreground-color='#E8EEF1'
+palette=['#4F6974', '#A0B0B6', '#8B9DA5', '#758992', '#61767F', '#4C626C', '#384E58', '#51646C', '#51646C', '#8B9DA5', '#758992', '#61767F', '#4C626C', '#384E58', '#384E58', '#2A383E']

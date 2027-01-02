@@ -1,4 +1,5 @@
 """Check terminal scheme structure and parity with the published Konsole colors."""
+import ast
 import configparser
 from pathlib import Path
 import unittest
@@ -73,7 +74,7 @@ class TerminalThemes(unittest.TestCase):
                                 self.assertEqual(c["selection-foreground"], v["selection_fg"])
                                 self.assertEqual(c["cursor-color"], v["foreground"])
                                 self.assertEqual(tuple(colors[str(i)] for i in range(16)), v["normal"]+v["bright"])
-                            else:
+                            elif terminal == "kitty":
                                 c=dict(line.split(maxsplit=1) for line in source.splitlines()
                                        if line and not line.startswith("#"))
                                 self.assertEqual(c["background"], v["background"])
@@ -82,8 +83,55 @@ class TerminalThemes(unittest.TestCase):
                                 self.assertEqual(c["selection_foreground"], v["selection_fg"])
                                 self.assertEqual(c["cursor"], v["foreground"])
                                 self.assertEqual(tuple(c[f"color{i}"] for i in range(16)), v["normal"]+v["bright"])
+                            elif terminal == "wezterm":
+                                c = tomllib.loads(source)["colors"]
+                                for key in ("background", "foreground", "selection_bg", "selection_fg"):
+                                    self.assertEqual(c[key], v[key])
+                                self.assertEqual(c["cursor_bg"], v["foreground"])
+                                self.assertEqual(tuple(c["ansi"]), v["normal"])
+                                self.assertEqual(tuple(c["brights"]), v["bright"])
+                            elif terminal == "ptyxis":
+                                c = configparser.ConfigParser()
+                                c.read_string(source)
+                                p = c["Palette"]
+                                self.assertEqual(p["Background"], v["background"])
+                                self.assertEqual(p["Foreground"], v["foreground"])
+                                self.assertEqual(p["CursorBackground"], v["foreground"])
+                                self.assertFalse(p.getboolean("UseSystemAccent"))
+                                self.assertEqual(tuple(p[f"Color{i}"] for i in range(16)), v["normal"]+v["bright"])
+                            elif terminal == "gnome-terminal":
+                                c = configparser.ConfigParser()
+                                c.read_string(source)
+                                p = c["/"]
+                                for key, role in (("background-color", "background"), ("foreground-color", "foreground"),
+                                                  ("highlight-background-color", "selection_bg"), ("highlight-foreground-color", "selection_fg")):
+                                    self.assertEqual(ast.literal_eval(p[key]), v[role])
+                                self.assertEqual(ast.literal_eval(p["cursor-background-color"]), v["foreground"])
+                                self.assertEqual(tuple(ast.literal_eval(p["palette"])), v["normal"]+v["bright"])
+                                self.assertFalse(p.getboolean("use-theme-colors"))
+                                self.assertTrue(p.getboolean("cursor-colors-set"))
+                                self.assertTrue(p.getboolean("highlight-colors-set"))
+                            elif terminal == "xfce-terminal":
+                                c = configparser.ConfigParser()
+                                c.read_string(source)
+                                p = c["Scheme"]
+                                for key, role in (("ColorBackground", "background"), ("ColorForeground", "foreground"),
+                                                  ("ColorSelection", "selection_fg"), ("ColorSelectionBackground", "selection_bg")):
+                                    self.assertEqual(p[key], v[role])
+                                self.assertEqual(p["ColorCursor"], v["foreground"])
+                                self.assertEqual(tuple(p["ColorPalette"].split(";")), v["normal"]+v["bright"])
+                                for flag in ("ColorUseTheme", "ColorCursorUseDefault", "ColorSelectionUseDefault"):
+                                    self.assertFalse(p.getboolean(flag))
+                            elif terminal == "termux":
+                                c = dict(line.split("=", 1) for line in source.splitlines() if line and not line.startswith("#"))
+                                self.assertEqual(c["background"], v["background"])
+                                self.assertEqual(c["foreground"], v["foreground"])
+                                self.assertEqual(c["cursor"], v["foreground"])
+                                self.assertEqual(tuple(c[f"color{i}"] for i in range(16)), v["normal"]+v["bright"])
+                            else:
+                                self.fail(f"Missing parser for {terminal}")
                             count += 1
-        self.assertEqual(count, 144)
+        self.assertEqual(count, 324)
 
 
 if __name__ == "__main__":

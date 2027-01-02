@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Rose Semantic'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#D2C9CE'
+background-color='#1B1719'
+cursor-background-color='#D2C9CE'
+cursor-foreground-color='#171315'
+highlight-background-color='#51464C'
+highlight-foreground-color='#D2C9CE'
+palette=['#51464C', '#A29492', '#919B91', '#99998C', '#9298A3', '#9A95A1', '#8C9B99', '#A4969D', '#A4969D', '#A29492', '#919B91', '#99998C', '#9298A3', '#9A95A1', '#8C9B99', '#D2C9CE']

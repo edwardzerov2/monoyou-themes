@@ -1,0 +1,13 @@
+[colors]
+foreground = "#C4CFCD"
+background = "#141919"
+cursor_bg = "#C4CFCD"
+cursor_fg = "#101515"
+cursor_border = "#C4CFCD"
+selection_bg = "#404D4B"
+selection_fg = "#C4CFCD"
+ansi = ["#404D4B", "#4D5D5A", "#5E6F6C", "#738481", "#8C9B99", "#A4B2B0", "#BCC7C5", "#8F9F9C"]
+brights = ["#8F9F9C", "#5E6F6C", "#738481", "#8C9B99", "#A4B2B0", "#BCC7C5", "#BCC7C5", "#C4CFCD"]
+
+[metadata]
+name = "MonoYou Luna Lagoon"

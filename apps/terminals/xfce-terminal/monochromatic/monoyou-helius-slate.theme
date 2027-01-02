@@ -1,0 +1,13 @@
+[Scheme]
+Name=MonoYou Helius Slate
+ColorUseTheme=FALSE
+ColorCursorUseDefault=FALSE
+ColorSelectionUseDefault=FALSE
+ColorBackgroundVary=FALSE
+ColorForeground=#2A383E
+ColorBackground=#E1E8EB
+ColorCursor=#2A383E
+ColorCursorForeground=#E8EEF1
+ColorSelection=#E8EEF1
+ColorSelectionBackground=#4F6974
+ColorPalette=#4F6974;#A0B0B6;#8B9DA5;#758992;#61767F;#4C626C;#384E58;#51646C;#51646C;#8B9DA5;#758992;#61767F;#4C626C;#384E58;#384E58;#2A383E

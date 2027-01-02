@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Crimson'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#D4C9C8'
+background-color='#1C1716'
+cursor-background-color='#D4C9C8'
+cursor-foreground-color='#181312'
+highlight-background-color='#524745'
+highlight-foreground-color='#D4C9C8'
+palette=['#524745', '#635553', '#766765', '#8B7C7A', '#A29492', '#B9ABAA', '#CCC1C0', '#A69795', '#A69795', '#766765', '#8B7C7A', '#A29492', '#B9ABAA', '#CCC1C0', '#CCC1C0', '#D4C9C8']

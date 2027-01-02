@@ -1,0 +1,12 @@
+[/]
+visible-name='MonoYou Luna Pine'
+use-theme-colors=false
+cursor-colors-set=true
+highlight-colors-set=true
+foreground-color='#C7CEC7'
+background-color='#161916'
+cursor-background-color='#C7CEC7'
+cursor-foreground-color='#121512'
+highlight-background-color='#444C44'
+highlight-foreground-color='#C7CEC7'
+palette=['#444C44', '#525C52', '#646E64', '#798379', '#919B91', '#A9B1A9', '#BFC6BF', '#949E94', '#949E94', '#646E64', '#798379', '#919B91', '#A9B1A9', '#BFC6BF', '#BFC6BF', '#C7CEC7']

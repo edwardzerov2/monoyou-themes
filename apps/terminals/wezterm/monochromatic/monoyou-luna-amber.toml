@@ -1,0 +1,13 @@
+[colors]
+foreground = "#CDCCC4"
+background = "#191814"
+cursor_bg = "#CDCCC4"
+cursor_fg = "#151410"
+cursor_border = "#CDCCC4"
+selection_bg = "#4B4A40"
+selection_fg = "#CDCCC4"
+ansi = ["#4B4A40", "#5A5A4D", "#6C6C5E", "#818173", "#99998C", "#B0AFA4", "#C5C4BC", "#9C9C8F"]
+brights = ["#9C9C8F", "#6C6C5E", "#818173", "#99998C", "#B0AFA4", "#C5C4BC", "#C5C4BC", "#CDCCC4"]
+
+[metadata]
+name = "MonoYou Luna Amber"
