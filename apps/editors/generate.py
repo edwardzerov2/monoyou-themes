@@ -7,9 +7,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent / "terminals"))
-from konsole.generate import FAMILIES, MODES, hex_roles, load_palette, load_semantic
+from konsole.generate import FAMILIES, MODES, hex_roles, load_palette
 
-VARIANTS = ("monochromatic", "semantic")
+VARIANTS = ("monochromatic",)
 EDITORS = ("kate-kwrite", "zed")
 ANSI = ("black", "red", "green", "yellow", "blue", "magenta", "cyan", "white")
 # Preserve the syntax relationships of the old Kate theme in both editors.
@@ -35,7 +35,7 @@ ZED_GROUPS = {
 }
 
 
-def roles(palette, mode, semantic):
+def roles(palette, mode):
     c, g = palette["colors"], palette["grayscale"]
     mid = g["step5" if mode == "helius" else "step4"]
     strong = g["step6" if mode == "helius" else "step5"]
@@ -43,8 +43,6 @@ def roles(palette, mode, semantic):
     result = {"normal": c["text"], "muted": c["subtext"],
               "red": strong, "green": mid, "yellow": strong, "blue": strong,
               "magenta": mid, "cyan": c["subtext"]}
-    if semantic is not None:
-        result.update({key: semantic[i][0] for i, key in enumerate(ANSI[1:7], 1)})
     return result
 
 
@@ -53,10 +51,10 @@ def mix(a, b, weight=.18):
                          for i in (1, 3, 5))
 
 
-def kate(palette, mode, sem, name):
+def kate(palette, mode, name):
     c = palette["colors"]
-    r = roles(palette, mode, sem)
-    t = hex_roles(palette, mode, sem)
+    r = roles(palette, mode)
+    t = hex_roles(palette, mode)
     selected = t["SelectionForeground"]
     text_styles = {}
     for group, keys in KATE_GROUPS.items():
@@ -103,10 +101,10 @@ def kate(palette, mode, sem, name):
     }
 
 
-def zed(palette, mode, sem, name):
+def zed(palette, mode, name):
     c = palette["colors"]
-    r = roles(palette, mode, sem)
-    t = hex_roles(palette, mode, sem)
+    r = roles(palette, mode)
+    t = hex_roles(palette, mode)
     # Structural colors are independent of the syntax/ANSI variant.
     base, island, island2 = (c[k] for k in ("base", "island1", "island2"))
     border, text, muted = (c[k] for k in ("overlay2", "text", "subtext"))
@@ -198,16 +196,14 @@ def zed(palette, mode, sem, name):
 def generate(palettes, editors=EDITORS, variants=VARIANTS):
     for mode, folder in MODES.items():
         for variant in variants:
-            semantic = load_semantic(palettes, mode, folder) if variant == "semantic" else None
             for family in FAMILIES:
                 p = load_palette(palettes, folder, family)
-                suffix = "-semantic" if semantic else ""
-                stem = f"monoyou-{mode}-{family}{suffix}"
-                name = f"MonoYou {mode.title()} {family.title()}" + (" Semantic" if semantic else "")
+                stem = f"monoyou-{mode}-{family}"
+                name = f"MonoYou {mode.title()} {family.title()}"
                 for editor in editors:
                     ext = ".theme" if editor == "kate-kwrite" else ".json"
                     renderer = kate if editor == "kate-kwrite" else zed
-                    yield Path(editor)/variant/(stem+ext), json.dumps(renderer(p, mode, semantic, name), indent=2) + "\n"
+                    yield Path(editor)/variant/(stem+ext), json.dumps(renderer(p, mode, name), indent=2) + "\n"
 
 
 def main():

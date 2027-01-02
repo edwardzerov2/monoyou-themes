@@ -32,10 +32,9 @@ class TerminalThemes(unittest.TestCase):
         count = 0
         for terminal, ext in TERMINALS.items():
             for variant in VARIANTS:
-                suffix = "-semantic" if variant == "semantic" else ""
                 for mode in MODES:
                     for family in FAMILIES:
-                        name = f"monoyou-{mode}-{family}{suffix}"
+                        name = f"monoyou-{mode}-{family}"
                         with self.subTest(terminal=terminal, name=name):
                             v = reference(ROOT / "konsole" / variant / (name + ".colorscheme"))
                             path = ROOT / terminal / variant / (name + ext)
@@ -131,7 +130,7 @@ class TerminalThemes(unittest.TestCase):
                             else:
                                 self.fail(f"Missing parser for {terminal}")
                             count += 1
-        self.assertEqual(count, 324)
+        self.assertEqual(count, 162)
 
 
 if __name__ == "__main__":

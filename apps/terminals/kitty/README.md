@@ -1,19 +1,18 @@
 # Kitty
 
-36 current themes: 18 monochromatic and 18 semantic color schemes for Helius and Luna across nine color families.
+18 monochromatic color schemes for Helius and Luna across nine color families.
 
 - **Monochromatic:** ANSI colors follow the selected family.
-- **Semantic:** ANSI colors 1–6 use [MonoYou Semantic](https://github.com/edwardzerov2/monoyou/blob/main/palettes/semantic.yaml), with Helius step5 and Luna step4. The background and foreground follow the selected family.
 
 ## Installation
 
 Copy the selected theme to `~/.config/kitty/themes/` and include it in your existing `kitty.conf`:
 
 ```conf
-include themes/monoyou-luna-cobalt-semantic.conf
+include themes/monoyou-luna-cobalt.conf
 ```
 
-Choose the file without the `-semantic` suffix for a monochromatic theme. Keep the rest of your configuration unchanged.
+Keep the rest of your configuration unchanged.
 
 ## Regenerate
 

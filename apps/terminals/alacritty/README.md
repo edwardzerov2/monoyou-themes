@@ -1,9 +1,8 @@
 # Alacritty
 
-36 current themes: 18 monochromatic and 18 semantic color schemes for Helius and Luna across nine color families.
+18 monochromatic color schemes for Helius and Luna across nine color families.
 
 - **Monochromatic:** ANSI colors follow the selected family.
-- **Semantic:** ANSI colors 1–6 use [MonoYou Semantic](https://github.com/edwardzerov2/monoyou/blob/main/palettes/semantic.yaml), with Helius step5 and Luna step4. The background and foreground follow the selected family.
 
 ## Installation
 
@@ -11,10 +10,10 @@ Copy the selected theme to `~/.config/alacritty/themes/` and add its path to you
 
 ```toml
 [general]
-import = ["~/.config/alacritty/themes/monoyou-luna-cobalt-semantic.toml"]
+import = ["~/.config/alacritty/themes/monoyou-luna-cobalt.toml"]
 ```
 
-For a monochromatic theme, choose the file without the `-semantic` suffix. Keep your existing imports and settings.
+Keep your existing imports and settings.
 
 ## Regenerate
 

@@ -4,7 +4,7 @@
 import argparse
 from pathlib import Path
 
-from konsole.generate import FAMILIES, MODES, hex_roles, load_palette, load_semantic, rgb
+from konsole.generate import FAMILIES, MODES, hex_roles, load_palette, rgb
 
 ROOT = Path(__file__).resolve().parent
 TERMINALS = {
@@ -13,11 +13,11 @@ TERMINALS = {
     "wezterm": ".toml", "xfce-terminal": ".theme",
 }
 ANSI = ("black", "red", "green", "yellow", "blue", "magenta", "cyan", "white")
-VARIANTS = ("monochromatic", "semantic")
+VARIANTS = ("monochromatic",)
 
 
-def color_values(palette, mode, semantic):
-    roles = hex_roles(palette, mode, semantic)
+def color_values(palette, mode):
+    roles = hex_roles(palette, mode)
     values = {
         "background": roles["Background"],
         "foreground": roles["Foreground"],
@@ -163,14 +163,12 @@ RENDERERS = {
 def generate(palettes, terminals, variants):
     for mode, folder in MODES.items():
         for variant in variants:
-            semantic = load_semantic(palettes, mode, folder) if variant == "semantic" else None
-            suffix = "-semantic" if semantic is not None else ""
             for family in FAMILIES:
                 palette = load_palette(palettes, folder, family)
-                values = color_values(palette, mode, semantic)
-                name = f"MonoYou {mode.title()} {family.title()}" + (" Semantic" if semantic is not None else "")
+                values = color_values(palette, mode)
+                name = f"MonoYou {mode.title()} {family.title()}"
                 for terminal in terminals:
-                    filename = f"monoyou-{mode}-{family}{suffix}{TERMINALS[terminal]}"
+                    filename = f"monoyou-{mode}-{family}{TERMINALS[terminal]}"
                     yield Path(terminal) / variant / filename, RENDERERS[terminal](values, name, mode)
 
 
