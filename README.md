@@ -35,7 +35,7 @@ Website themes will be listed as they are added.
 
 Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou-colors).
 
-Terminal themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna.
+Terminal themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna. Konsole supports both variants for all 18 Helius and Luna palettes.
 
 ## Installation
 
