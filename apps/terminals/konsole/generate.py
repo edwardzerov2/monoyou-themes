@@ -83,8 +83,9 @@ def load_palette(root, folder, family):
 def load_semantic(root, mode, folder):
     reference = yaml.safe_load((root / "semantic.yaml").read_text())
     step = reference["step"][mode]
-    if step != "step6":
-        raise ValueError(f"Expected step6 for semantic {mode}, got {step}")
+    if not isinstance(step, str) or not re.fullmatch(r"step[1-6]", step):
+        raise ValueError(f"Invalid semantic step for {mode}: {step}")
+    faint_step = f"step{max(1, int(step[-1]) - 1)}"
     colors = {}
     for entry in reference["colors"].values():
         number = entry["ansi"]
@@ -94,7 +95,7 @@ def load_semantic(root, mode, folder):
         shades = load_palette(root, folder, family)["grayscale"]
         if entry[mode].upper() != shades[step].upper():
             raise ValueError(f"Outdated semantic reference: {mode}/{family}")
-        colors[number] = (shades[step], shades["step5"])
+        colors[number] = (shades[step], shades[faint_step])
     if set(colors) != set(range(1, 7)):
         raise ValueError("Semantic palette must define ANSI colors 1–6")
     return colors

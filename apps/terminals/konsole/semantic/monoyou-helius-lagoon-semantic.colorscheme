@@ -17,58 +17,58 @@ Color=179,194,192
 Color=81,102,99
 
 [Color1]
-Color=91,68,66
-
-[Color1Faint]
 Color=111,88,86
 
+[Color1Faint]
+Color=131,108,106
+
 [Color1Intense]
-Color=91,68,66
+Color=111,88,86
 
 [Color2]
-Color=64,79,64
-
-[Color2Faint]
 Color=84,99,84
 
+[Color2Faint]
+Color=104,119,104
+
 [Color2Intense]
-Color=64,79,64
+Color=84,99,84
 
 [Color3]
-Color=77,76,56
-
-[Color3Faint]
 Color=97,96,76
 
+[Color3Faint]
+Color=117,116,96
+
 [Color3Intense]
-Color=77,76,56
+Color=97,96,76
 
 [Color4]
-Color=66,75,92
-
-[Color4Faint]
 Color=86,95,112
 
+[Color4Faint]
+Color=106,115,132
+
 [Color4Intense]
-Color=66,75,92
+Color=86,95,112
 
 [Color5]
-Color=78,70,89
-
-[Color5Faint]
 Color=98,90,109
 
+[Color5Faint]
+Color=118,110,129
+
 [Color5Intense]
-Color=78,70,89
+Color=98,90,109
 
 [Color6]
-Color=55,80,77
-
-[Color6Faint]
 Color=76,100,97
 
+[Color6Faint]
+Color=96,120,117
+
 [Color6Intense]
-Color=55,80,77
+Color=76,100,97
 
 [Color7]
 Color=81,102,99

@@ -25,7 +25,7 @@ The two variants share the same background, foreground and selection colors.
 - Background: `base`; foreground: `text`; faint foreground: `subtext`.
 - ANSI 0: `accent`, faint `overlay2`, intense `subtext`.
 - ANSI 1–6 (monochromatic): `step1`–`step6` of the selected family, with faint and intense shades shifted one step (clamped at the ends).
-- ANSI 1–6 (semantic): Crimson, Pine, Amber, Cobalt, Amethyst and Lagoon from [semantic.yaml](https://github.com/edwardzerov2/monoyou/blob/main/palettes/semantic.yaml). Normal and intense use `step6`; faint uses `step5`.
+- ANSI 1–6 (semantic): Crimson, Pine, Amber, Cobalt, Amethyst and Lagoon from [semantic.yaml](https://github.com/edwardzerov2/monoyou/blob/main/palettes/semantic.yaml). Normal and intense use `step5` in Helius and `step4` in Luna; faint uses the preceding step to reduce contrast.
 - ANSI 7: `subtext`, faint `step2`, intense `text`.
 - Selection: `accent` with `text` in Luna or `island1` in Helius for readable contrast.
 
