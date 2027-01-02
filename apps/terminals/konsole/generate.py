@@ -69,7 +69,7 @@ WallpaperOpacity=1""")
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("palettes", type=Path, help="Path to monoyou-colors/palettes")
-    parser.add_argument("--output", type=Path, default=ROOT)
+    parser.add_argument("--output", type=Path, default=ROOT / "monochromatic")
     parser.add_argument("--check", action="store_true", help="Check existing schemes against the palettes.")
     args = parser.parse_args()
     generated = {}

@@ -1,6 +1,8 @@
 # Konsole
 
-18 monochromatic color schemes: Helius and Luna, each with nine color families.
+18 color schemes in `monochromatic/`: Helius and Luna, each with nine color families.
+
+The `semantic/` directory is reserved for semantic schemes.
 
 ## Installation
 
@@ -8,7 +10,7 @@ From this directory:
 
 ```bash
 mkdir -p "${XDG_DATA_HOME:-$HOME/.local/share}/konsole"
-cp monoyou-{helius,luna}-*.colorscheme "${XDG_DATA_HOME:-$HOME/.local/share}/konsole/"
+cp monochromatic/monoyou-{helius,luna}-*.colorscheme "${XDG_DATA_HOME:-$HOME/.local/share}/konsole/"
 ```
 
 Choose a MonoYou scheme in the Konsole profile's Appearance settings.

@@ -10,7 +10,7 @@ Part of the MonoYou ecosystem.
 
 Themes are grouped by category in `apps/`. See the searchable [ecosystem catalog](https://edwardzerov2.github.io/monoyou-colors/#apps) for all projects.
 
-The checklist tracks the new Helius and Luna themes. ✓ = ready; — = not available yet.
+The checklist tracks the new Helius and Luna monochromatic themes. ✓ = ready; — = not available yet.
 
 | Category | Application | Helius | Luna |
 | :--- | :--- | :---: | :---: |
@@ -34,6 +34,8 @@ Website themes will be listed as they are added.
 - **Luna:** Dark mode, inspired by the moon.
 
 Both modes share the nine color families defined in [MonoYou Colors](https://github.com/edwardzerov2/monoyou-colors).
+
+Terminal themes are organized into two directories: `monochromatic/` for monochromatic schemes and `semantic/` for schemes with distinct semantic colors. Legacy schemes are retained in the corresponding directories until migrated to Helius and Luna.
 
 ## Installation
 
