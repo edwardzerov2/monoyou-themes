@@ -8,7 +8,7 @@ Part of the MonoYou ecosystem.
 
 ## Applications
 
-Themes are grouped by category in `apps/`. See the searchable [ecosystem catalog](https://edwardzerov2.github.io/monoyou-colors/#apps) for all projects.
+Themes are grouped by category in `apps/`. See the searchable [ecosystem catalog](https://edwardzerov2.github.io/monoyou/#apps) for all projects.
 
 The checklist tracks the new Helius and Luna monochromatic themes. ✓ = ready; — = not available yet.
 
