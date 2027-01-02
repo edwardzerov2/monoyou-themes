@@ -1,0 +1,44 @@
+# MonoYou Luna Crimson
+
+[colors.primary]
+background = "#1C1716"
+foreground = "#D4C9C8"
+dim_foreground = "#A69795"
+
+[colors.cursor]
+text = "#181312"
+cursor = "#D4C9C8"
+
+[colors.selection]
+text = "#D4C9C8"
+background = "#524745"
+
+[colors.normal]
+black = "#524745"
+red = "#635553"
+green = "#766765"
+yellow = "#8B7C7A"
+blue = "#A29492"
+magenta = "#B9ABAA"
+cyan = "#CCC1C0"
+white = "#A69795"
+
+[colors.bright]
+black = "#A69795"
+red = "#766765"
+green = "#8B7C7A"
+yellow = "#A29492"
+blue = "#B9ABAA"
+magenta = "#CCC1C0"
+cyan = "#CCC1C0"
+white = "#D4C9C8"
+
+[colors.dim]
+black = "#3C3231"
+red = "#635553"
+green = "#635553"
+yellow = "#766765"
+blue = "#8B7C7A"
+magenta = "#A29492"
+cyan = "#B9ABAA"
+white = "#766765"

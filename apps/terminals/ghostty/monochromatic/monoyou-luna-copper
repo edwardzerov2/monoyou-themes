@@ -1,0 +1,25 @@
+# MonoYou Luna Copper
+
+background = #1B1814
+foreground = #D2CBC4
+cursor-color = #D2CBC4
+cursor-text = #171410
+selection-background = #504841
+selection-foreground = #D2CBC4
+
+palette = 0=#504841
+palette = 1=#61574E
+palette = 2=#73695F
+palette = 3=#887E74
+palette = 4=#A0968D
+palette = 5=#B6ADA4
+palette = 6=#CAC3BC
+palette = 7=#A3998F
+palette = 8=#A3998F
+palette = 9=#73695F
+palette = 10=#887E74
+palette = 11=#A0968D
+palette = 12=#B6ADA4
+palette = 13=#CAC3BC
+palette = 14=#CAC3BC
+palette = 15=#D2CBC4

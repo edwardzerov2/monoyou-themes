@@ -1,0 +1,44 @@
+# MonoYou Luna Pine
+
+[colors.primary]
+background = "#161916"
+foreground = "#C7CEC7"
+dim_foreground = "#949E94"
+
+[colors.cursor]
+text = "#121512"
+cursor = "#C7CEC7"
+
+[colors.selection]
+text = "#C7CEC7"
+background = "#444C44"
+
+[colors.normal]
+black = "#444C44"
+red = "#525C52"
+green = "#646E64"
+yellow = "#798379"
+blue = "#919B91"
+magenta = "#A9B1A9"
+cyan = "#BFC6BF"
+white = "#949E94"
+
+[colors.bright]
+black = "#949E94"
+red = "#646E64"
+green = "#798379"
+yellow = "#919B91"
+blue = "#A9B1A9"
+magenta = "#BFC6BF"
+cyan = "#BFC6BF"
+white = "#C7CEC7"
+
+[colors.dim]
+black = "#313731"
+red = "#525C52"
+green = "#525C52"
+yellow = "#646E64"
+blue = "#798379"
+magenta = "#919B91"
+cyan = "#A9B1A9"
+white = "#646E64"

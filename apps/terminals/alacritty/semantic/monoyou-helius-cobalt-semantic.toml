@@ -1,0 +1,44 @@
+# MonoYou Helius Cobalt Semantic
+
+[colors.primary]
+background = "#E4E7ED"
+foreground = "#303641"
+dim_foreground = "#596170"
+
+[colors.cursor]
+text = "#EAEDF2"
+cursor = "#303641"
+
+[colors.selection]
+text = "#EAEDF2"
+background = "#5B6479"
+
+[colors.normal]
+black = "#5B6479"
+red = "#6F5856"
+green = "#546354"
+yellow = "#61604C"
+blue = "#565F70"
+magenta = "#625A6D"
+cyan = "#4C6461"
+white = "#596170"
+
+[colors.bright]
+black = "#596170"
+red = "#6F5856"
+green = "#546354"
+yellow = "#61604C"
+blue = "#565F70"
+magenta = "#625A6D"
+cyan = "#4C6461"
+white = "#303641"
+
+[colors.dim]
+black = "#B9BFCA"
+red = "#836C6A"
+green = "#687768"
+yellow = "#757460"
+blue = "#6A7384"
+magenta = "#766E81"
+cyan = "#607875"
+white = "#929AA9"

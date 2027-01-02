@@ -1,0 +1,25 @@
+# MonoYou Luna Lagoon
+
+background = #141919
+foreground = #C4CFCD
+cursor-color = #C4CFCD
+cursor-text = #101515
+selection-background = #404D4B
+selection-foreground = #C4CFCD
+
+palette = 0=#404D4B
+palette = 1=#4D5D5A
+palette = 2=#5E6F6C
+palette = 3=#738481
+palette = 4=#8C9B99
+palette = 5=#A4B2B0
+palette = 6=#BCC7C5
+palette = 7=#8F9F9C
+palette = 8=#8F9F9C
+palette = 9=#5E6F6C
+palette = 10=#738481
+palette = 11=#8C9B99
+palette = 12=#A4B2B0
+palette = 13=#BCC7C5
+palette = 14=#BCC7C5
+palette = 15=#C4CFCD

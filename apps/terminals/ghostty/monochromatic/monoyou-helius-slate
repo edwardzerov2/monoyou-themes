@@ -1,0 +1,25 @@
+# MonoYou Helius Slate
+
+background = #E1E8EB
+foreground = #2A383E
+cursor-color = #2A383E
+cursor-text = #E8EEF1
+selection-background = #4F6974
+selection-foreground = #E8EEF1
+
+palette = 0=#4F6974
+palette = 1=#A0B0B6
+palette = 2=#8B9DA5
+palette = 3=#758992
+palette = 4=#61767F
+palette = 5=#4C626C
+palette = 6=#384E58
+palette = 7=#51646C
+palette = 8=#51646C
+palette = 9=#8B9DA5
+palette = 10=#758992
+palette = 11=#61767F
+palette = 12=#4C626C
+palette = 13=#384E58
+palette = 14=#384E58
+palette = 15=#2A383E

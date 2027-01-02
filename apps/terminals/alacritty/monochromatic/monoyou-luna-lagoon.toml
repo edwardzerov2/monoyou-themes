@@ -1,0 +1,44 @@
+# MonoYou Luna Lagoon
+
+[colors.primary]
+background = "#141919"
+foreground = "#C4CFCD"
+dim_foreground = "#8F9F9C"
+
+[colors.cursor]
+text = "#101515"
+cursor = "#C4CFCD"
+
+[colors.selection]
+text = "#C4CFCD"
+background = "#404D4B"
+
+[colors.normal]
+black = "#404D4B"
+red = "#4D5D5A"
+green = "#5E6F6C"
+yellow = "#738481"
+blue = "#8C9B99"
+magenta = "#A4B2B0"
+cyan = "#BCC7C5"
+white = "#8F9F9C"
+
+[colors.bright]
+black = "#8F9F9C"
+red = "#5E6F6C"
+green = "#738481"
+yellow = "#8C9B99"
+blue = "#A4B2B0"
+magenta = "#BCC7C5"
+cyan = "#BCC7C5"
+white = "#C4CFCD"
+
+[colors.dim]
+black = "#2D3836"
+red = "#4D5D5A"
+green = "#4D5D5A"
+yellow = "#5E6F6C"
+blue = "#738481"
+magenta = "#8C9B99"
+cyan = "#A4B2B0"
+white = "#5E6F6C"

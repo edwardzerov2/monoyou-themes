@@ -1,0 +1,44 @@
+# MonoYou Helius Amethyst
+
+[colors.primary]
+background = "#E8E6EC"
+foreground = "#38333F"
+dim_foreground = "#645D6D"
+
+[colors.cursor]
+text = "#EEECF1"
+cursor = "#38333F"
+
+[colors.selection]
+text = "#EEECF1"
+background = "#696075"
+
+[colors.normal]
+black = "#696075"
+red = "#AFAAB7"
+green = "#9D96A6"
+yellow = "#898293"
+blue = "#766E81"
+magenta = "#625A6D"
+cyan = "#4E4659"
+white = "#645D6D"
+
+[colors.bright]
+black = "#645D6D"
+red = "#9D96A6"
+green = "#898293"
+yellow = "#766E81"
+blue = "#625A6D"
+magenta = "#4E4659"
+cyan = "#4E4659"
+white = "#38333F"
+
+[colors.dim]
+black = "#C1BCC8"
+red = "#AFAAB7"
+green = "#AFAAB7"
+yellow = "#9D96A6"
+blue = "#898293"
+magenta = "#766E81"
+cyan = "#625A6D"
+white = "#9D96A6"

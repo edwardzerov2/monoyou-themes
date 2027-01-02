@@ -1,0 +1,25 @@
+# MonoYou Helius Pine Semantic
+
+background = #E4E9E3
+foreground = #2F392F
+cursor-color = #2F392F
+cursor-text = #EAEEEA
+selection-background = #586A58
+selection-foreground = #EAEEEA
+
+palette = 0=#586A58
+palette = 1=#6F5856
+palette = 2=#546354
+palette = 3=#61604C
+palette = 4=#565F70
+palette = 5=#625A6D
+palette = 6=#4C6461
+palette = 7=#586558
+palette = 8=#586558
+palette = 9=#6F5856
+palette = 10=#546354
+palette = 11=#61604C
+palette = 12=#565F70
+palette = 13=#625A6D
+palette = 14=#4C6461
+palette = 15=#2F392F

@@ -1,0 +1,25 @@
+# MonoYou Luna Cobalt
+
+background = #16181C
+foreground = #C8CCD4
+cursor-color = #C8CCD4
+cursor-text = #121418
+selection-background = #454A53
+selection-foreground = #C8CCD4
+
+palette = 0=#454A53
+palette = 1=#535964
+palette = 2=#656B77
+palette = 3=#7A808C
+palette = 4=#9298A3
+palette = 5=#AAAFB9
+palette = 6=#C0C4CC
+palette = 7=#959BA7
+palette = 8=#959BA7
+palette = 9=#656B77
+palette = 10=#7A808C
+palette = 11=#9298A3
+palette = 12=#AAAFB9
+palette = 13=#C0C4CC
+palette = 14=#C0C4CC
+palette = 15=#C8CCD4

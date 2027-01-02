@@ -1,0 +1,25 @@
+# MonoYou Helius Crimson
+
+background = #EDE5E4
+foreground = #403230
+cursor-color = #403230
+cursor-text = #F2EBEA
+selection-background = #775D5A
+selection-foreground = #F2EBEA
+
+palette = 0=#775D5A
+palette = 1=#B9A8A6
+palette = 2=#A89492
+palette = 3=#95807E
+palette = 4=#836C6A
+palette = 5=#6F5856
+palette = 6=#5B4442
+palette = 7=#6F5B59
+palette = 8=#6F5B59
+palette = 9=#A89492
+palette = 10=#95807E
+palette = 11=#836C6A
+palette = 12=#6F5856
+palette = 13=#5B4442
+palette = 14=#5B4442
+palette = 15=#403230

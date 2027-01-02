@@ -1,0 +1,44 @@
+# MonoYou Luna Cobalt Semantic
+
+[colors.primary]
+background = "#16181C"
+foreground = "#C8CCD4"
+dim_foreground = "#959BA7"
+
+[colors.cursor]
+text = "#121418"
+cursor = "#C8CCD4"
+
+[colors.selection]
+text = "#C8CCD4"
+background = "#454A53"
+
+[colors.normal]
+black = "#454A53"
+red = "#A29492"
+green = "#919B91"
+yellow = "#99998C"
+blue = "#9298A3"
+magenta = "#9A95A1"
+cyan = "#8C9B99"
+white = "#959BA7"
+
+[colors.bright]
+black = "#959BA7"
+red = "#A29492"
+green = "#919B91"
+yellow = "#99998C"
+blue = "#9298A3"
+magenta = "#9A95A1"
+cyan = "#8C9B99"
+white = "#C8CCD4"
+
+[colors.dim]
+black = "#31353D"
+red = "#8B7C7A"
+green = "#798379"
+yellow = "#818173"
+blue = "#7A808C"
+magenta = "#827D8A"
+cyan = "#738481"
+white = "#656B77"

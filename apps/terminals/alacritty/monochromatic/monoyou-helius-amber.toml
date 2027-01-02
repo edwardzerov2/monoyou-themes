@@ -1,0 +1,44 @@
+# MonoYou Helius Amber
+
+[colors.primary]
+background = "#E8E7E1"
+foreground = "#37372A"
+dim_foreground = "#636251"
+
+[colors.cursor]
+text = "#EDEDE8"
+cursor = "#37372A"
+
+[colors.selection]
+text = "#EDEDE8"
+background = "#67664F"
+
+[colors.normal]
+black = "#67664F"
+red = "#AEAE9F"
+green = "#9C9B8A"
+yellow = "#888775"
+blue = "#757460"
+magenta = "#61604C"
+cyan = "#4D4C38"
+white = "#636251"
+
+[colors.bright]
+black = "#636251"
+red = "#9C9B8A"
+green = "#888775"
+yellow = "#757460"
+blue = "#61604C"
+magenta = "#4D4C38"
+cyan = "#4D4C38"
+white = "#37372A"
+
+[colors.dim]
+black = "#C0C0B3"
+red = "#AEAE9F"
+green = "#AEAE9F"
+yellow = "#9C9B8A"
+blue = "#888775"
+magenta = "#757460"
+cyan = "#61604C"
+white = "#9C9B8A"

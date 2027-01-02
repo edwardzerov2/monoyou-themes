@@ -1,0 +1,25 @@
+# MonoYou Helius Copper Semantic
+
+background = #EBE6E1
+foreground = #3E342B
+cursor-color = #3E342B
+cursor-text = #F1ECE8
+selection-background = #73614F
+selection-foreground = #F1ECE8
+
+palette = 0=#73614F
+palette = 1=#6F5856
+palette = 2=#546354
+palette = 3=#61604C
+palette = 4=#565F70
+palette = 5=#625A6D
+palette = 6=#4C6461
+palette = 7=#6B5E52
+palette = 8=#6B5E52
+palette = 9=#6F5856
+palette = 10=#546354
+palette = 11=#61604C
+palette = 12=#565F70
+palette = 13=#625A6D
+palette = 14=#4C6461
+palette = 15=#3E342B

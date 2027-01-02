@@ -1,0 +1,25 @@
+# MonoYou Luna Cobalt Semantic
+
+background = #16181C
+foreground = #C8CCD4
+cursor-color = #C8CCD4
+cursor-text = #121418
+selection-background = #454A53
+selection-foreground = #C8CCD4
+
+palette = 0=#454A53
+palette = 1=#A29492
+palette = 2=#919B91
+palette = 3=#99998C
+palette = 4=#9298A3
+palette = 5=#9A95A1
+palette = 6=#8C9B99
+palette = 7=#959BA7
+palette = 8=#959BA7
+palette = 9=#A29492
+palette = 10=#919B91
+palette = 11=#99998C
+palette = 12=#9298A3
+palette = 13=#9A95A1
+palette = 14=#8C9B99
+palette = 15=#C8CCD4

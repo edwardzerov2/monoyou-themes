@@ -1,0 +1,25 @@
+# MonoYou Helius Lagoon
+
+background = #E1E9E8
+foreground = #2A3A37
+cursor-color = #2A3A37
+cursor-text = #E8EFED
+selection-background = #4E6B67
+selection-foreground = #E8EFED
+
+palette = 0=#4E6B67
+palette = 1=#9FB1AE
+palette = 2=#8A9F9B
+palette = 3=#758B88
+palette = 4=#607875
+palette = 5=#4C6461
+palette = 6=#37504D
+palette = 7=#516663
+palette = 8=#516663
+palette = 9=#8A9F9B
+palette = 10=#758B88
+palette = 11=#607875
+palette = 12=#4C6461
+palette = 13=#37504D
+palette = 14=#37504D
+palette = 15=#2A3A37

@@ -1,0 +1,44 @@
+# MonoYou Helius Rose
+
+[colors.primary]
+background = "#ECE5E8"
+foreground = "#3E3238"
+dim_foreground = "#6C5B64"
+
+[colors.cursor]
+text = "#F1EBEE"
+cursor = "#3E3238"
+
+[colors.selection]
+text = "#F1EBEE"
+background = "#745D69"
+
+[colors.normal]
+black = "#745D69"
+red = "#B7A8B0"
+green = "#A5949D"
+yellow = "#928089"
+blue = "#806C76"
+magenta = "#6C5862"
+cyan = "#57444E"
+white = "#6C5B64"
+
+[colors.bright]
+black = "#6C5B64"
+red = "#A5949D"
+green = "#928089"
+yellow = "#806C76"
+blue = "#6C5862"
+magenta = "#57444E"
+cyan = "#57444E"
+white = "#3E3238"
+
+[colors.dim]
+black = "#C7BBC1"
+red = "#B7A8B0"
+green = "#B7A8B0"
+yellow = "#A5949D"
+blue = "#928089"
+magenta = "#806C76"
+cyan = "#6C5862"
+white = "#A5949D"

@@ -1,0 +1,25 @@
+# MonoYou Helius Cobalt
+
+background = #E4E7ED
+foreground = #303641
+cursor-color = #303641
+cursor-text = #EAEDF2
+selection-background = #5B6479
+selection-foreground = #EAEDF2
+
+palette = 0=#5B6479
+palette = 1=#A6ADBA
+palette = 2=#929AA9
+palette = 3=#7E8696
+palette = 4=#6A7384
+palette = 5=#565F70
+palette = 6=#424B5C
+palette = 7=#596170
+palette = 8=#596170
+palette = 9=#929AA9
+palette = 10=#7E8696
+palette = 11=#6A7384
+palette = 12=#565F70
+palette = 13=#424B5C
+palette = 14=#424B5C
+palette = 15=#303641

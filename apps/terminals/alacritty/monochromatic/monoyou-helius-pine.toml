@@ -1,0 +1,44 @@
+# MonoYou Helius Pine
+
+[colors.primary]
+background = "#E4E9E3"
+foreground = "#2F392F"
+dim_foreground = "#586558"
+
+[colors.cursor]
+text = "#EAEEEA"
+cursor = "#2F392F"
+
+[colors.selection]
+text = "#EAEEEA"
+background = "#586A58"
+
+[colors.normal]
+black = "#586A58"
+red = "#A5B0A5"
+green = "#919E91"
+yellow = "#7C8A7C"
+blue = "#687768"
+magenta = "#546354"
+cyan = "#404F40"
+white = "#586558"
+
+[colors.bright]
+black = "#586558"
+red = "#919E91"
+green = "#7C8A7C"
+yellow = "#687768"
+blue = "#546354"
+magenta = "#404F40"
+cyan = "#404F40"
+white = "#2F392F"
+
+[colors.dim]
+black = "#B8C2B8"
+red = "#A5B0A5"
+green = "#A5B0A5"
+yellow = "#919E91"
+blue = "#7C8A7C"
+magenta = "#687768"
+cyan = "#546354"
+white = "#919E91"

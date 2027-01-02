@@ -1,0 +1,25 @@
+# MonoYou Luna Copper Semantic
+
+background = #1B1814
+foreground = #D2CBC4
+cursor-color = #D2CBC4
+cursor-text = #171410
+selection-background = #504841
+selection-foreground = #D2CBC4
+
+palette = 0=#504841
+palette = 1=#A29492
+palette = 2=#919B91
+palette = 3=#99998C
+palette = 4=#9298A3
+palette = 5=#9A95A1
+palette = 6=#8C9B99
+palette = 7=#A3998F
+palette = 8=#A3998F
+palette = 9=#A29492
+palette = 10=#919B91
+palette = 11=#99998C
+palette = 12=#9298A3
+palette = 13=#9A95A1
+palette = 14=#8C9B99
+palette = 15=#D2CBC4

@@ -1,0 +1,25 @@
+# MonoYou Helius Amber
+
+background = #E8E7E1
+foreground = #37372A
+cursor-color = #37372A
+cursor-text = #EDEDE8
+selection-background = #67664F
+selection-foreground = #EDEDE8
+
+palette = 0=#67664F
+palette = 1=#AEAE9F
+palette = 2=#9C9B8A
+palette = 3=#888775
+palette = 4=#757460
+palette = 5=#61604C
+palette = 6=#4D4C38
+palette = 7=#636251
+palette = 8=#636251
+palette = 9=#9C9B8A
+palette = 10=#888775
+palette = 11=#757460
+palette = 12=#61604C
+palette = 13=#4D4C38
+palette = 14=#4D4C38
+palette = 15=#37372A

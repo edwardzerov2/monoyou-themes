@@ -1,0 +1,25 @@
+# MonoYou Helius Rose
+
+background = #ECE5E8
+foreground = #3E3238
+cursor-color = #3E3238
+cursor-text = #F1EBEE
+selection-background = #745D69
+selection-foreground = #F1EBEE
+
+palette = 0=#745D69
+palette = 1=#B7A8B0
+palette = 2=#A5949D
+palette = 3=#928089
+palette = 4=#806C76
+palette = 5=#6C5862
+palette = 6=#57444E
+palette = 7=#6C5B64
+palette = 8=#6C5B64
+palette = 9=#A5949D
+palette = 10=#928089
+palette = 11=#806C76
+palette = 12=#6C5862
+palette = 13=#57444E
+palette = 14=#57444E
+palette = 15=#3E3238

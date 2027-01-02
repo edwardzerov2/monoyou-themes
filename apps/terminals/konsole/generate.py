@@ -19,7 +19,7 @@ def rgb(hex_color):
     return ",".join(str(int(hex_color[i:i+2], 16)) for i in (1, 3, 5))
 
 
-def roles(palette, mode, semantic=None):
+def hex_roles(palette, mode, semantic=None):
     c = palette["colors"]
     g = palette["grayscale"]
     result = {
@@ -48,7 +48,11 @@ def roles(palette, mode, semantic=None):
         result[f"Color{number}"] = g[f"step{number}"]
         result[f"Color{number}Faint"] = g[f"step{max(1, number-1)}"]
         result[f"Color{number}Intense"] = g[f"step{min(6, number+1)}"]
-    return {section: rgb(color) for section, color in result.items()}
+    return result
+
+
+def roles(palette, mode, semantic=None):
+    return {section: rgb(color) for section, color in hex_roles(palette, mode, semantic).items()}
 
 
 def render(palette, mode, family, semantic=None):

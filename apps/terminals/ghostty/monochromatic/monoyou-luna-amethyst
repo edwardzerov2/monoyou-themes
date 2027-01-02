@@ -1,0 +1,25 @@
+# MonoYou Luna Amethyst
+
+background = #19171B
+foreground = #CECAD2
+cursor-color = #CECAD2
+cursor-text = #151317
+selection-background = #4C4851
+selection-foreground = #CECAD2
+
+palette = 0=#4C4851
+palette = 1=#5B5662
+palette = 2=#6D6875
+palette = 3=#827D8A
+palette = 4=#9A95A1
+palette = 5=#B1ACB7
+palette = 6=#C6C2CA
+palette = 7=#9D98A5
+palette = 8=#9D98A5
+palette = 9=#6D6875
+palette = 10=#827D8A
+palette = 11=#9A95A1
+palette = 12=#B1ACB7
+palette = 13=#C6C2CA
+palette = 14=#C6C2CA
+palette = 15=#CECAD2

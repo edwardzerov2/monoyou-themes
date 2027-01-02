@@ -1,0 +1,44 @@
+# MonoYou Luna Amber
+
+[colors.primary]
+background = "#191814"
+foreground = "#CDCCC4"
+dim_foreground = "#9C9C8F"
+
+[colors.cursor]
+text = "#151410"
+cursor = "#CDCCC4"
+
+[colors.selection]
+text = "#CDCCC4"
+background = "#4B4A40"
+
+[colors.normal]
+black = "#4B4A40"
+red = "#5A5A4D"
+green = "#6C6C5E"
+yellow = "#818173"
+blue = "#99998C"
+magenta = "#B0AFA4"
+cyan = "#C5C4BC"
+white = "#9C9C8F"
+
+[colors.bright]
+black = "#9C9C8F"
+red = "#6C6C5E"
+green = "#818173"
+yellow = "#99998C"
+blue = "#B0AFA4"
+magenta = "#C5C4BC"
+cyan = "#C5C4BC"
+white = "#CDCCC4"
+
+[colors.dim]
+black = "#36362D"
+red = "#5A5A4D"
+green = "#5A5A4D"
+yellow = "#6C6C5E"
+blue = "#818173"
+magenta = "#99998C"
+cyan = "#B0AFA4"
+white = "#6C6C5E"

@@ -1,0 +1,44 @@
+# MonoYou Luna Cobalt
+
+[colors.primary]
+background = "#16181C"
+foreground = "#C8CCD4"
+dim_foreground = "#959BA7"
+
+[colors.cursor]
+text = "#121418"
+cursor = "#C8CCD4"
+
+[colors.selection]
+text = "#C8CCD4"
+background = "#454A53"
+
+[colors.normal]
+black = "#454A53"
+red = "#535964"
+green = "#656B77"
+yellow = "#7A808C"
+blue = "#9298A3"
+magenta = "#AAAFB9"
+cyan = "#C0C4CC"
+white = "#959BA7"
+
+[colors.bright]
+black = "#959BA7"
+red = "#656B77"
+green = "#7A808C"
+yellow = "#9298A3"
+blue = "#AAAFB9"
+magenta = "#C0C4CC"
+cyan = "#C0C4CC"
+white = "#C8CCD4"
+
+[colors.dim]
+black = "#31353D"
+red = "#535964"
+green = "#535964"
+yellow = "#656B77"
+blue = "#7A808C"
+magenta = "#9298A3"
+cyan = "#AAAFB9"
+white = "#656B77"

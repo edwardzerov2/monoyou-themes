@@ -1,0 +1,44 @@
+# MonoYou Luna Copper
+
+[colors.primary]
+background = "#1B1814"
+foreground = "#D2CBC4"
+dim_foreground = "#A3998F"
+
+[colors.cursor]
+text = "#171410"
+cursor = "#D2CBC4"
+
+[colors.selection]
+text = "#D2CBC4"
+background = "#504841"
+
+[colors.normal]
+black = "#504841"
+red = "#61574E"
+green = "#73695F"
+yellow = "#887E74"
+blue = "#A0968D"
+magenta = "#B6ADA4"
+cyan = "#CAC3BC"
+white = "#A3998F"
+
+[colors.bright]
+black = "#A3998F"
+red = "#73695F"
+green = "#887E74"
+yellow = "#A0968D"
+blue = "#B6ADA4"
+magenta = "#CAC3BC"
+cyan = "#CAC3BC"
+white = "#D2CBC4"
+
+[colors.dim]
+black = "#3B342D"
+red = "#61574E"
+green = "#61574E"
+yellow = "#73695F"
+blue = "#887E74"
+magenta = "#A0968D"
+cyan = "#B6ADA4"
+white = "#73695F"

@@ -1,0 +1,44 @@
+# MonoYou Helius Lagoon Semantic
+
+[colors.primary]
+background = "#E1E9E8"
+foreground = "#2A3A37"
+dim_foreground = "#516663"
+
+[colors.cursor]
+text = "#E8EFED"
+cursor = "#2A3A37"
+
+[colors.selection]
+text = "#E8EFED"
+background = "#4E6B67"
+
+[colors.normal]
+black = "#4E6B67"
+red = "#6F5856"
+green = "#546354"
+yellow = "#61604C"
+blue = "#565F70"
+magenta = "#625A6D"
+cyan = "#4C6461"
+white = "#516663"
+
+[colors.bright]
+black = "#516663"
+red = "#6F5856"
+green = "#546354"
+yellow = "#61604C"
+blue = "#565F70"
+magenta = "#625A6D"
+cyan = "#4C6461"
+white = "#2A3A37"
+
+[colors.dim]
+black = "#B3C2C0"
+red = "#836C6A"
+green = "#687768"
+yellow = "#757460"
+blue = "#6A7384"
+magenta = "#766E81"
+cyan = "#607875"
+white = "#8A9F9B"

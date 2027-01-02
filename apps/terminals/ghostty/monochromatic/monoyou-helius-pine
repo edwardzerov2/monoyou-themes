@@ -1,0 +1,25 @@
+# MonoYou Helius Pine
+
+background = #E4E9E3
+foreground = #2F392F
+cursor-color = #2F392F
+cursor-text = #EAEEEA
+selection-background = #586A58
+selection-foreground = #EAEEEA
+
+palette = 0=#586A58
+palette = 1=#A5B0A5
+palette = 2=#919E91
+palette = 3=#7C8A7C
+palette = 4=#687768
+palette = 5=#546354
+palette = 6=#404F40
+palette = 7=#586558
+palette = 8=#586558
+palette = 9=#919E91
+palette = 10=#7C8A7C
+palette = 11=#687768
+palette = 12=#546354
+palette = 13=#404F40
+palette = 14=#404F40
+palette = 15=#2F392F

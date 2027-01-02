@@ -1,0 +1,25 @@
+# MonoYou Luna Rose Semantic
+
+background = #1B1719
+foreground = #D2C9CE
+cursor-color = #D2C9CE
+cursor-text = #171315
+selection-background = #51464C
+selection-foreground = #D2C9CE
+
+palette = 0=#51464C
+palette = 1=#A29492
+palette = 2=#919B91
+palette = 3=#99998C
+palette = 4=#9298A3
+palette = 5=#9A95A1
+palette = 6=#8C9B99
+palette = 7=#A4969D
+palette = 8=#A4969D
+palette = 9=#A29492
+palette = 10=#919B91
+palette = 11=#99998C
+palette = 12=#9298A3
+palette = 13=#9A95A1
+palette = 14=#8C9B99
+palette = 15=#D2C9CE

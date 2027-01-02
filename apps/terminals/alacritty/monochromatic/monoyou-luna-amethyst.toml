@@ -1,0 +1,44 @@
+# MonoYou Luna Amethyst
+
+[colors.primary]
+background = "#19171B"
+foreground = "#CECAD2"
+dim_foreground = "#9D98A5"
+
+[colors.cursor]
+text = "#151317"
+cursor = "#CECAD2"
+
+[colors.selection]
+text = "#CECAD2"
+background = "#4C4851"
+
+[colors.normal]
+black = "#4C4851"
+red = "#5B5662"
+green = "#6D6875"
+yellow = "#827D8A"
+blue = "#9A95A1"
+magenta = "#B1ACB7"
+cyan = "#C6C2CA"
+white = "#9D98A5"
+
+[colors.bright]
+black = "#9D98A5"
+red = "#6D6875"
+green = "#827D8A"
+yellow = "#9A95A1"
+blue = "#B1ACB7"
+magenta = "#C6C2CA"
+cyan = "#C6C2CA"
+white = "#CECAD2"
+
+[colors.dim]
+black = "#37333B"
+red = "#5B5662"
+green = "#5B5662"
+yellow = "#6D6875"
+blue = "#827D8A"
+magenta = "#9A95A1"
+cyan = "#B1ACB7"
+white = "#6D6875"

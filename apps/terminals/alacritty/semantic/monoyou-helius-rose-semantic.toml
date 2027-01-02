@@ -1,0 +1,44 @@
+# MonoYou Helius Rose Semantic
+
+[colors.primary]
+background = "#ECE5E8"
+foreground = "#3E3238"
+dim_foreground = "#6C5B64"
+
+[colors.cursor]
+text = "#F1EBEE"
+cursor = "#3E3238"
+
+[colors.selection]
+text = "#F1EBEE"
+background = "#745D69"
+
+[colors.normal]
+black = "#745D69"
+red = "#6F5856"
+green = "#546354"
+yellow = "#61604C"
+blue = "#565F70"
+magenta = "#625A6D"
+cyan = "#4C6461"
+white = "#6C5B64"
+
+[colors.bright]
+black = "#6C5B64"
+red = "#6F5856"
+green = "#546354"
+yellow = "#61604C"
+blue = "#565F70"
+magenta = "#625A6D"
+cyan = "#4C6461"
+white = "#3E3238"
+
+[colors.dim]
+black = "#C7BBC1"
+red = "#836C6A"
+green = "#687768"
+yellow = "#757460"
+blue = "#6A7384"
+magenta = "#766E81"
+cyan = "#607875"
+white = "#A5949D"

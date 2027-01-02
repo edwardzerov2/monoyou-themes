@@ -1,0 +1,44 @@
+# MonoYou Helius Slate
+
+[colors.primary]
+background = "#E1E8EB"
+foreground = "#2A383E"
+dim_foreground = "#51646C"
+
+[colors.cursor]
+text = "#E8EEF1"
+cursor = "#2A383E"
+
+[colors.selection]
+text = "#E8EEF1"
+background = "#4F6974"
+
+[colors.normal]
+black = "#4F6974"
+red = "#A0B0B6"
+green = "#8B9DA5"
+yellow = "#758992"
+blue = "#61767F"
+magenta = "#4C626C"
+cyan = "#384E58"
+white = "#51646C"
+
+[colors.bright]
+black = "#51646C"
+red = "#8B9DA5"
+green = "#758992"
+yellow = "#61767F"
+blue = "#4C626C"
+magenta = "#384E58"
+cyan = "#384E58"
+white = "#2A383E"
+
+[colors.dim]
+black = "#B4C1C7"
+red = "#A0B0B6"
+green = "#A0B0B6"
+yellow = "#8B9DA5"
+blue = "#758992"
+magenta = "#61767F"
+cyan = "#4C626C"
+white = "#8B9DA5"

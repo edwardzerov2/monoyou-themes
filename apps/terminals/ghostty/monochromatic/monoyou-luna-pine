@@ -1,0 +1,25 @@
+# MonoYou Luna Pine
+
+background = #161916
+foreground = #C7CEC7
+cursor-color = #C7CEC7
+cursor-text = #121512
+selection-background = #444C44
+selection-foreground = #C7CEC7
+
+palette = 0=#444C44
+palette = 1=#525C52
+palette = 2=#646E64
+palette = 3=#798379
+palette = 4=#919B91
+palette = 5=#A9B1A9
+palette = 6=#BFC6BF
+palette = 7=#949E94
+palette = 8=#949E94
+palette = 9=#646E64
+palette = 10=#798379
+palette = 11=#919B91
+palette = 12=#A9B1A9
+palette = 13=#BFC6BF
+palette = 14=#BFC6BF
+palette = 15=#C7CEC7

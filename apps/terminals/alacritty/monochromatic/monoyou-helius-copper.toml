@@ -1,0 +1,44 @@
+# MonoYou Helius Copper
+
+[colors.primary]
+background = "#EBE6E1"
+foreground = "#3E342B"
+dim_foreground = "#6B5E52"
+
+[colors.cursor]
+text = "#F1ECE8"
+cursor = "#3E342B"
+
+[colors.selection]
+text = "#F1ECE8"
+background = "#73614F"
+
+[colors.normal]
+black = "#73614F"
+red = "#B6AAA0"
+green = "#A4978B"
+yellow = "#918375"
+blue = "#7F6F61"
+magenta = "#6B5B4D"
+cyan = "#574739"
+white = "#6B5E52"
+
+[colors.bright]
+black = "#6B5E52"
+red = "#A4978B"
+green = "#918375"
+yellow = "#7F6F61"
+blue = "#6B5B4D"
+magenta = "#574739"
+cyan = "#574739"
+white = "#3E342B"
+
+[colors.dim]
+black = "#C7BDB4"
+red = "#B6AAA0"
+green = "#B6AAA0"
+yellow = "#A4978B"
+blue = "#918375"
+magenta = "#7F6F61"
+cyan = "#6B5B4D"
+white = "#A4978B"

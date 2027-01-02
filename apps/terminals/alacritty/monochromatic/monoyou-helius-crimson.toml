@@ -1,0 +1,44 @@
+# MonoYou Helius Crimson
+
+[colors.primary]
+background = "#EDE5E4"
+foreground = "#403230"
+dim_foreground = "#6F5B59"
+
+[colors.cursor]
+text = "#F2EBEA"
+cursor = "#403230"
+
+[colors.selection]
+text = "#F2EBEA"
+background = "#775D5A"
+
+[colors.normal]
+black = "#775D5A"
+red = "#B9A8A6"
+green = "#A89492"
+yellow = "#95807E"
+blue = "#836C6A"
+magenta = "#6F5856"
+cyan = "#5B4442"
+white = "#6F5B59"
+
+[colors.bright]
+black = "#6F5B59"
+red = "#A89492"
+green = "#95807E"
+yellow = "#836C6A"
+blue = "#6F5856"
+magenta = "#5B4442"
+cyan = "#5B4442"
+white = "#403230"
+
+[colors.dim]
+black = "#CABBB9"
+red = "#B9A8A6"
+green = "#B9A8A6"
+yellow = "#A89492"
+blue = "#95807E"
+magenta = "#836C6A"
+cyan = "#6F5856"
+white = "#A89492"

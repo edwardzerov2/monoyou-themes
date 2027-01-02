@@ -1,0 +1,44 @@
+# MonoYou Luna Slate
+
+[colors.primary]
+background = "#14191B"
+foreground = "#C4CED2"
+dim_foreground = "#8F9EA4"
+
+[colors.cursor]
+text = "#101517"
+cursor = "#C4CED2"
+
+[colors.selection]
+text = "#C4CED2"
+background = "#414C51"
+
+[colors.normal]
+black = "#414C51"
+red = "#4E5B61"
+green = "#5F6E74"
+yellow = "#748389"
+blue = "#8D9AA0"
+magenta = "#A5B1B6"
+cyan = "#BCC6CA"
+white = "#8F9EA4"
+
+[colors.bright]
+black = "#8F9EA4"
+red = "#5F6E74"
+green = "#748389"
+yellow = "#8D9AA0"
+blue = "#A5B1B6"
+magenta = "#BCC6CA"
+cyan = "#BCC6CA"
+white = "#C4CED2"
+
+[colors.dim]
+black = "#2D373B"
+red = "#4E5B61"
+green = "#4E5B61"
+yellow = "#5F6E74"
+blue = "#748389"
+magenta = "#8D9AA0"
+cyan = "#A5B1B6"
+white = "#5F6E74"
